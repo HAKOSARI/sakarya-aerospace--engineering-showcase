@@ -33,9 +33,9 @@ Earlier [run 38041864370](https://github.com/HAKOSARI/sakarya-aerospace--enginee
 
 This is **not** an exhaustive mutation score. It depends on the deliberately selected mutants; other logical operators, R5 date boundaries, R1/R2 precedence, rule-ID-only mutations and human-approval mutations remain future student contribution opportunities (Issue #7). One assertion-based killer for R4 is not yet the preferred two independent lines of defense for critical rules. The engine makes advisory REUSE/REVIEW/REVERIFY recommendations only; it never accepts or certifies a real system.
 
-**Review status:** Technical experiment verified; PR #9 remains Draft and unmerged. No private laboratory content was used. Final owner approval and additional student review are still required before any merge.
+[PR #9](https://github.com/HAKOSARI/sakarya-aerospace--engineering-showcase/pull/9) closed without merging. The workflow and artifact above preserve the result of that historical experiment.
 
-## Later R7 integration verification — Draft PR #11
+## Historical R7 integration verification — PR #11
 
 This is a separate later run; historical R1–R6 evidence above is retained. Commit `bec454d333370fdb30c8b1cb330dbaeec27aedf7` on isolated integration branch.
 
@@ -58,9 +58,9 @@ This is a separate later run; historical R1–R6 evidence above is retained. Com
 | R7 | R7_subset_to_equality | KILLED | 2 |
 | R7 | R7_wrong_label | KILLED | 8 |
 
-**Selected core mutants: 11/11 KILLED; no SURVIVED or INVALID reported.** Canary separately KILLED. R7/R6 ordering mutant not included. This is synthetic software evidence, not exhaustive mutation coverage, verified physical subsystem scope, certification, or engineering acceptance. That Draft status describes the historical record, not current main. R7 is now active on main; see the current reconciliation below.
+**Selected core mutants: 11/11 KILLED; no SURVIVED or INVALID reported.** Canary separately KILLED. R7/R6 ordering mutant not included. This is synthetic software evidence, not exhaustive mutation coverage, verified physical subsystem scope, certification, or engineering acceptance. [PR #11](https://github.com/HAKOSARI/sakarya-aerospace--engineering-showcase/pull/11) closed without merging. R7 is active on main.
 
 
 ## Current reconciliation — 3 December 2026
 
-[Audit and raw results](evidence-audit-2026-12-03.md): current source `10fa4d114e`, 75 test items, 11 selected core mutants killed and a separate killed canary. Historical PR CI run 44101771705 used head `51c7b4975393dded6f382c6c054130ab3b165fc0` (merge checkout `82445d4`), not main head `10fa4d114e`. The engine bytes match, and the new local mutation run independently verifies the main baseline. Canary never contributes to the 11-mutant quality denominator. This does not establish exhaustive mutation adequacy or physical fault coverage.
+[Audit and raw results](evidence-audit-2026-12-03.md): current source `10fa4d114e`, 75 test items, 11 selected core mutants killed and a separate killed canary. The [historical PR job](https://github.com/HAKOSARI/sakarya-aerospace--engineering-showcase/actions/runs/44101771705/job/134103377527) checked out `82445d4` for PR head `51c7b49`. Both commits and `main@10fa4d114e` share Git tree `213e1a53cf0de2d8d930fc627b167cb541449836`. The local run reproduced the result on that source. Canary never contributes to the 11-mutant quality denominator. This does not establish exhaustive mutation adequacy or physical fault coverage.

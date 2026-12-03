@@ -56,7 +56,7 @@ These are not contradictory results from one engine: they are **different polici
 
 ## Synthetic EO camera evidence engine (PR #2)
 
-**Implemented in this PR branch (CI status must be checked against the relevant run):** `src/camera_evidence.py` provides provisional per-requirement recommendations; `data/generate_camera_cases.py` generates a deterministic, explicitly synthetic JSON dataset using seed `20261010`; `tests/test_camera_evidence.py` contains pytest tests. The original `src/change_impact.py` remains unchanged.
+At `main@10fa4d114e`, `src/camera_evidence.py` recommends a disposition for each requirement. The dataset generator uses seed `20261010`. The camera and scope test files exercise the engine with synthetic records.
 
 | Rule | Implemented decision | Status |
 |---|---|---|
@@ -82,7 +82,7 @@ subsystems in one pytest test; these pairs are not 961 separate tests.
 
 The 365-day evidence-age window is an **invented educational policy**, not an aviation standard. The `human_approval` flag is recorded but is **not** an authorized sign-off: the advisory engine **never accepts** a requirement. It does not execute engineering tests, validate provenance signatures, verify a real configuration hash, manage anomalies, or grant airworthiness approval.
 
-Run locally from `examples/change-impact-demo`:
+Run the 72 camera and scope items locally from `examples/change-impact-demo`. Use `python -m pytest -q tests` for the full 75-item suite.
 
 ```bash
 python data/generate_camera_cases.py

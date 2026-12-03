@@ -1,0 +1,17 @@
+{
+  "scope": "Historical PR #23 two-module selection reconstructed from module list; exact November selector file not verified.",
+  "selectors": [
+    "tests/test_camera_evidence.py",
+    "tests/test_scope_evidence.py"
+  ],
+  "synthetic_priority_weights": {
+    "R1": 3,
+    "R2": 2,
+    "R3": 3,
+    "R4": 3,
+    "R5": 2,
+    "R6": 1,
+    "R7": 3
+  },
+  "weight_limit": "Illustrative ordinal priorities, not measured physical hazard probabilities or customer costs."
+}
