@@ -58,4 +58,9 @@ This is a separate later run; historical R1–R6 evidence above is retained. Com
 | R7 | R7_subset_to_equality | KILLED | 2 |
 | R7 | R7_wrong_label | KILLED | 8 |
 
-**Selected core mutants: 11/11 KILLED; no SURVIVED or INVALID reported.** Canary separately KILLED. R7/R6 ordering mutant not included. This is synthetic software evidence, not exhaustive mutation coverage, verified physical subsystem scope, certification, or engineering acceptance. PR #11 remains Draft pending explicit merge approval.
+**Selected core mutants: 11/11 KILLED; no SURVIVED or INVALID reported.** Canary separately KILLED. R7/R6 ordering mutant not included. This is synthetic software evidence, not exhaustive mutation coverage, verified physical subsystem scope, certification, or engineering acceptance. That Draft status describes the historical record, not current main. R7 is now active on main; see the current reconciliation below.
+
+
+## Current reconciliation — 3 December 2026
+
+[Audit and raw results](evidence-audit-2026-12-03.md): current source `10fa4d114e`, 75 test items, 11 selected core mutants killed and a separate killed canary. Historical PR CI run 44101771705 used head `51c7b4975393dded6f382c6c054130ab3b165fc0` (merge checkout `82445d4`), not main head `10fa4d114e`. The engine bytes match, and the new local mutation run independently verifies the main baseline. Canary never contributes to the 11-mutant quality denominator. This does not establish exhaustive mutation adequacy or physical fault coverage.

@@ -13,14 +13,16 @@
 ```bash
 cd examples/change-impact-demo
 python data/generate_camera_cases.py
-python -m pytest -q tests/test_camera_evidence.py tests/test_scope_evidence.py
+python -m pytest -q tests
 ```
 
 **Community standards:** [Code of Conduct](CODE_OF_CONDUCT.md) · [Contribution guide](CONTRIBUTING.md) · [Security policy](SECURITY.md) · [Discussion governance](docs/community-governance.md) · [Public metrics](docs/public-metrics.md).
 
 **First contribution in 30 minutes:** Read [CONTRIBUTING.md](CONTRIBUTING.md), choose a [good first issue](https://github.com/HAKOSARI/sakarya-aerospace--engineering-showcase/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22), and open a small PR with a reproducible change. Start with a documentation clarification or an additional synthetic test.
 
-**Current public baseline:** R1–R7 synthetic EO-camera advisory rules, 34 camera tests, 3 showcase tests and 11 selected mutation checks were verified for [PR #12](https://github.com/HAKOSARI/sakarya-aerospace--engineering-showcase/pull/12) before merge. This is **software verification of invented cases**, not aircraft certification, airworthiness, HIL/flight-test evidence, customer evidence, or engineering acceptance. The browser demo is an educational reimplementation; the Python module is the reference behavior.
+**Current public baseline:** At [`10fa4d114e`](https://github.com/HAKOSARI/sakarya-aerospace--engineering-showcase/commit/10fa4d114e086f1b804c288d6fdb6a7e90e5787b), the complete demo suite contains **75 pytest items**: 52 camera-evidence, 20 scope-evidence and 3 original change-impact tests. [CI run 44112317197](https://github.com/HAKOSARI/sakarya-aerospace--engineering-showcase/actions/runs/44112317197) passed in 0.16 seconds; this is one environment-specific historical measurement. The 961 nonempty scope pairs are checked inside **one** of those pytest items, not 961 additional tests. Active rule priority is **R1 → R2 → R3 → R4 → R5 → R7 → R6**. Eleven selected core mutants were killed; canary is a separate execution control, excluded from the quality denominator. See the [claim/source reconciliation and independent observation](docs/evidence-audit-2026-12-03.md) for commit bindings, fresh checks, costs and limitations.
+
+These are **synthetic software checks**, not aircraft certification, airworthiness, HIL/flight-test evidence, customer evidence, or engineering acceptance. `accepted` remains false even when a reuse candidate is recommended. The goal is auditable evidence applicability for potentially expensive verification activities; physical-test savings and zero operational risk have **not** been demonstrated. The browser demo is an educational reimplementation; the Python module is the reference behavior.
 
 ---
 ## Focus
