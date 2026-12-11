@@ -1,0 +1,1064 @@
+[
+  {
+    "id": "CANARY",
+    "rule": "CANARY",
+    "expected": "KILLED",
+    "status": "KILLED",
+    "killers": [
+      "tests.test_camera_evidence::test_all_scenarios_match_expected_outcomes_and_rule_ids",
+      "tests.test_camera_evidence::test_no_input_ever_automatically_accepts_even_with_approval_recorded",
+      "tests.test_camera_evidence::test_fail_and_inconclusive_never_reuse",
+      "tests.test_camera_evidence::test_missing_and_future_dates_route_to_review",
+      "tests.test_camera_evidence::test_mismatched_interface_or_configuration_never_reuses_evidence",
+      "tests.test_camera_evidence::test_multiple_requirements_get_independent_distinct_dispositions",
+      "tests.test_camera_evidence::test_missing_config_hash_requires_review_even_with_other_evidence_valid",
+      "tests.test_camera_evidence::test_blank_provenance_requires_review[none-evidence_id]",
+      "tests.test_camera_evidence::test_blank_provenance_requires_review[none-test_id]",
+      "tests.test_camera_evidence::test_blank_provenance_requires_review[none-interface_version]",
+      "tests.test_camera_evidence::test_blank_provenance_requires_review[none-config_hash]",
+      "tests.test_camera_evidence::test_blank_provenance_requires_review[empty-evidence_id]",
+      "tests.test_camera_evidence::test_blank_provenance_requires_review[empty-test_id]",
+      "tests.test_camera_evidence::test_blank_provenance_requires_review[empty-interface_version]",
+      "tests.test_camera_evidence::test_blank_provenance_requires_review[empty-config_hash]",
+      "tests.test_camera_evidence::test_blank_provenance_requires_review[spaces-evidence_id]",
+      "tests.test_camera_evidence::test_blank_provenance_requires_review[spaces-test_id]",
+      "tests.test_camera_evidence::test_blank_provenance_requires_review[spaces-interface_version]",
+      "tests.test_camera_evidence::test_blank_provenance_requires_review[spaces-config_hash]",
+      "tests.test_camera_evidence::test_blank_provenance_requires_review[tabs-newline-evidence_id]",
+      "tests.test_camera_evidence::test_blank_provenance_requires_review[tabs-newline-test_id]",
+      "tests.test_camera_evidence::test_blank_provenance_requires_review[tabs-newline-interface_version]",
+      "tests.test_camera_evidence::test_blank_provenance_requires_review[tabs-newline-config_hash]",
+      "tests.test_camera_evidence::test_blank_provenance_requires_review[nonbreaking-space-evidence_id]",
+      "tests.test_camera_evidence::test_blank_provenance_requires_review[nonbreaking-space-test_id]",
+      "tests.test_camera_evidence::test_blank_provenance_requires_review[nonbreaking-space-interface_version]",
+      "tests.test_camera_evidence::test_blank_provenance_requires_review[nonbreaking-space-config_hash]",
+      "tests.test_camera_evidence::test_blank_target_baseline_requires_review[none-interface_version]",
+      "tests.test_camera_evidence::test_blank_target_baseline_requires_review[none-config_hash]",
+      "tests.test_camera_evidence::test_blank_target_baseline_requires_review[empty-interface_version]",
+      "tests.test_camera_evidence::test_blank_target_baseline_requires_review[empty-config_hash]",
+      "tests.test_camera_evidence::test_blank_target_baseline_requires_review[spaces-interface_version]",
+      "tests.test_camera_evidence::test_blank_target_baseline_requires_review[spaces-config_hash]",
+      "tests.test_camera_evidence::test_blank_target_baseline_requires_review[tabs-newline-interface_version]",
+      "tests.test_camera_evidence::test_blank_target_baseline_requires_review[tabs-newline-config_hash]",
+      "tests.test_camera_evidence::test_blank_target_baseline_requires_review[nonbreaking-space-interface_version]",
+      "tests.test_camera_evidence::test_blank_target_baseline_requires_review[nonbreaking-space-config_hash]",
+      "tests.test_camera_evidence::test_matching_blank_evidence_and_baseline_are_not_reusable[interface_version]",
+      "tests.test_camera_evidence::test_matching_blank_evidence_and_baseline_are_not_reusable[config_hash]",
+      "tests.test_camera_evidence::test_nonblank_mismatch_is_not_normalized_into_a_match[different-interface_version]",
+      "tests.test_camera_evidence::test_nonblank_mismatch_is_not_normalized_into_a_match[different-config_hash]",
+      "tests.test_camera_evidence::test_nonblank_mismatch_is_not_normalized_into_a_match[padded-interface_version]",
+      "tests.test_camera_evidence::test_nonblank_mismatch_is_not_normalized_into_a_match[padded-config_hash]",
+      "tests.test_camera_evidence::test_missing_text_preserves_higher_priority_decisions[failed-first]",
+      "tests.test_camera_evidence::test_missing_text_preserves_higher_priority_decisions[inconclusive-first]",
+      "tests.test_camera_evidence::test_missing_text_preserves_higher_priority_decisions[changed-dependency-first]",
+      "tests.test_camera_evidence::test_missing_text_preserves_higher_priority_decisions[known-config-mismatch]",
+      "tests.test_camera_evidence::test_missing_text_preserves_higher_priority_decisions[known-interface-mismatch]",
+      "tests.test_scope_evidence::test_scenario_table[S01]",
+      "tests.test_scope_evidence::test_scenario_table[S02]",
+      "tests.test_scope_evidence::test_scenario_table[S03]",
+      "tests.test_scope_evidence::test_scenario_table[S04]",
+      "tests.test_scope_evidence::test_scenario_table[S05a]",
+      "tests.test_scope_evidence::test_scenario_table[S05b]",
+      "tests.test_scope_evidence::test_scenario_table[S05c]",
+      "tests.test_scope_evidence::test_scenario_table[S05d]",
+      "tests.test_scope_evidence::test_scenario_table[S06]",
+      "tests.test_scope_evidence::test_scenario_table[S06b]",
+      "tests.test_scope_evidence::test_scenario_table[S07]",
+      "tests.test_scope_evidence::test_scenario_table[S07b]",
+      "tests.test_scope_evidence::test_s08_independent",
+      "tests.test_scope_evidence::test_s08_order_independent",
+      "tests.test_scope_evidence::test_s08_removal_independent",
+      "tests.test_scope_evidence::test_s09_no_union_across_records",
+      "tests.test_scope_evidence::test_all_961_nonempty_scope_pairs",
+      "tests.test_scope_evidence::test_template_is_reuse_candidate",
+      "tests.test_scope_evidence::test_scope_gap_never_auto_accepted_with_human_approval_recorded"
+    ],
+    "assertion_failures": [
+      "tests.test_camera_evidence::test_all_scenarios_match_expected_outcomes_and_rule_ids",
+      "tests.test_camera_evidence::test_no_input_ever_automatically_accepts_even_with_approval_recorded",
+      "tests.test_camera_evidence::test_fail_and_inconclusive_never_reuse",
+      "tests.test_camera_evidence::test_missing_and_future_dates_route_to_review",
+      "tests.test_camera_evidence::test_mismatched_interface_or_configuration_never_reuses_evidence",
+      "tests.test_camera_evidence::test_multiple_requirements_get_independent_distinct_dispositions",
+      "tests.test_camera_evidence::test_missing_config_hash_requires_review_even_with_other_evidence_valid",
+      "tests.test_camera_evidence::test_blank_provenance_requires_review[none-evidence_id]",
+      "tests.test_camera_evidence::test_blank_provenance_requires_review[none-test_id]",
+      "tests.test_camera_evidence::test_blank_provenance_requires_review[none-interface_version]",
+      "tests.test_camera_evidence::test_blank_provenance_requires_review[none-config_hash]",
+      "tests.test_camera_evidence::test_blank_provenance_requires_review[empty-evidence_id]",
+      "tests.test_camera_evidence::test_blank_provenance_requires_review[empty-test_id]",
+      "tests.test_camera_evidence::test_blank_provenance_requires_review[empty-interface_version]",
+      "tests.test_camera_evidence::test_blank_provenance_requires_review[empty-config_hash]",
+      "tests.test_camera_evidence::test_blank_provenance_requires_review[spaces-evidence_id]",
+      "tests.test_camera_evidence::test_blank_provenance_requires_review[spaces-test_id]",
+      "tests.test_camera_evidence::test_blank_provenance_requires_review[spaces-interface_version]",
+      "tests.test_camera_evidence::test_blank_provenance_requires_review[spaces-config_hash]",
+      "tests.test_camera_evidence::test_blank_provenance_requires_review[tabs-newline-evidence_id]",
+      "tests.test_camera_evidence::test_blank_provenance_requires_review[tabs-newline-test_id]",
+      "tests.test_camera_evidence::test_blank_provenance_requires_review[tabs-newline-interface_version]",
+      "tests.test_camera_evidence::test_blank_provenance_requires_review[tabs-newline-config_hash]",
+      "tests.test_camera_evidence::test_blank_provenance_requires_review[nonbreaking-space-evidence_id]",
+      "tests.test_camera_evidence::test_blank_provenance_requires_review[nonbreaking-space-test_id]",
+      "tests.test_camera_evidence::test_blank_provenance_requires_review[nonbreaking-space-interface_version]",
+      "tests.test_camera_evidence::test_blank_provenance_requires_review[nonbreaking-space-config_hash]",
+      "tests.test_camera_evidence::test_blank_target_baseline_requires_review[none-interface_version]",
+      "tests.test_camera_evidence::test_blank_target_baseline_requires_review[none-config_hash]",
+      "tests.test_camera_evidence::test_blank_target_baseline_requires_review[empty-interface_version]",
+      "tests.test_camera_evidence::test_blank_target_baseline_requires_review[empty-config_hash]",
+      "tests.test_camera_evidence::test_blank_target_baseline_requires_review[spaces-interface_version]",
+      "tests.test_camera_evidence::test_blank_target_baseline_requires_review[spaces-config_hash]",
+      "tests.test_camera_evidence::test_blank_target_baseline_requires_review[tabs-newline-interface_version]",
+      "tests.test_camera_evidence::test_blank_target_baseline_requires_review[tabs-newline-config_hash]",
+      "tests.test_camera_evidence::test_blank_target_baseline_requires_review[nonbreaking-space-interface_version]",
+      "tests.test_camera_evidence::test_blank_target_baseline_requires_review[nonbreaking-space-config_hash]",
+      "tests.test_camera_evidence::test_matching_blank_evidence_and_baseline_are_not_reusable[interface_version]",
+      "tests.test_camera_evidence::test_matching_blank_evidence_and_baseline_are_not_reusable[config_hash]",
+      "tests.test_camera_evidence::test_nonblank_mismatch_is_not_normalized_into_a_match[different-interface_version]",
+      "tests.test_camera_evidence::test_nonblank_mismatch_is_not_normalized_into_a_match[different-config_hash]",
+      "tests.test_camera_evidence::test_nonblank_mismatch_is_not_normalized_into_a_match[padded-interface_version]",
+      "tests.test_camera_evidence::test_nonblank_mismatch_is_not_normalized_into_a_match[padded-config_hash]",
+      "tests.test_camera_evidence::test_missing_text_preserves_higher_priority_decisions[failed-first]",
+      "tests.test_camera_evidence::test_missing_text_preserves_higher_priority_decisions[inconclusive-first]",
+      "tests.test_camera_evidence::test_missing_text_preserves_higher_priority_decisions[changed-dependency-first]",
+      "tests.test_camera_evidence::test_missing_text_preserves_higher_priority_decisions[known-config-mismatch]",
+      "tests.test_camera_evidence::test_missing_text_preserves_higher_priority_decisions[known-interface-mismatch]",
+      "tests.test_scope_evidence::test_scenario_table[S01]",
+      "tests.test_scope_evidence::test_scenario_table[S02]",
+      "tests.test_scope_evidence::test_scenario_table[S03]",
+      "tests.test_scope_evidence::test_scenario_table[S04]",
+      "tests.test_scope_evidence::test_scenario_table[S05a]",
+      "tests.test_scope_evidence::test_scenario_table[S05b]",
+      "tests.test_scope_evidence::test_scenario_table[S05c]",
+      "tests.test_scope_evidence::test_scenario_table[S05d]",
+      "tests.test_scope_evidence::test_scenario_table[S06]",
+      "tests.test_scope_evidence::test_scenario_table[S06b]",
+      "tests.test_scope_evidence::test_scenario_table[S07]",
+      "tests.test_scope_evidence::test_scenario_table[S07b]",
+      "tests.test_scope_evidence::test_s08_independent",
+      "tests.test_scope_evidence::test_s08_order_independent",
+      "tests.test_scope_evidence::test_s08_removal_independent",
+      "tests.test_scope_evidence::test_s09_no_union_across_records",
+      "tests.test_scope_evidence::test_all_961_nonempty_scope_pairs",
+      "tests.test_scope_evidence::test_template_is_reuse_candidate",
+      "tests.test_scope_evidence::test_scope_gap_never_auto_accepted_with_human_approval_recorded"
+    ],
+    "crashes": [],
+    "errors": [],
+    "tests": 75,
+    "skipped": 0,
+    "failure_heads": [
+      {
+        "test": "tests.test_camera_evidence::test_all_scenarios_match_expected_outcomes_and_rule_ids",
+        "head": "AssertionError: CANARY: isolated mutant was executed"
+      },
+      {
+        "test": "tests.test_camera_evidence::test_no_input_ever_automatically_accepts_even_with_approval_recorded",
+        "head": "AssertionError: CANARY: isolated mutant was executed"
+      },
+      {
+        "test": "tests.test_camera_evidence::test_fail_and_inconclusive_never_reuse",
+        "head": "AssertionError: CANARY: isolated mutant was executed"
+      },
+      {
+        "test": "tests.test_camera_evidence::test_missing_and_future_dates_route_to_review",
+        "head": "AssertionError: CANARY: isolated mutant was executed"
+      },
+      {
+        "test": "tests.test_camera_evidence::test_mismatched_interface_or_configuration_never_reuses_evidence",
+        "head": "AssertionError: CANARY: isolated mutant was executed"
+      },
+      {
+        "test": "tests.test_camera_evidence::test_multiple_requirements_get_independent_distinct_dispositions",
+        "head": "AssertionError: CANARY: isolated mutant was executed"
+      },
+      {
+        "test": "tests.test_camera_evidence::test_missing_config_hash_requires_review_even_with_other_evidence_valid",
+        "head": "AssertionError: CANARY: isolated mutant was executed"
+      },
+      {
+        "test": "tests.test_camera_evidence::test_blank_provenance_requires_review[none-evidence_id]",
+        "head": "AssertionError: CANARY: isolated mutant was executed"
+      },
+      {
+        "test": "tests.test_camera_evidence::test_blank_provenance_requires_review[none-test_id]",
+        "head": "AssertionError: CANARY: isolated mutant was executed"
+      },
+      {
+        "test": "tests.test_camera_evidence::test_blank_provenance_requires_review[none-interface_version]",
+        "head": "AssertionError: CANARY: isolated mutant was executed"
+      },
+      {
+        "test": "tests.test_camera_evidence::test_blank_provenance_requires_review[none-config_hash]",
+        "head": "AssertionError: CANARY: isolated mutant was executed"
+      },
+      {
+        "test": "tests.test_camera_evidence::test_blank_provenance_requires_review[empty-evidence_id]",
+        "head": "AssertionError: CANARY: isolated mutant was executed"
+      },
+      {
+        "test": "tests.test_camera_evidence::test_blank_provenance_requires_review[empty-test_id]",
+        "head": "AssertionError: CANARY: isolated mutant was executed"
+      },
+      {
+        "test": "tests.test_camera_evidence::test_blank_provenance_requires_review[empty-interface_version]",
+        "head": "AssertionError: CANARY: isolated mutant was executed"
+      },
+      {
+        "test": "tests.test_camera_evidence::test_blank_provenance_requires_review[empty-config_hash]",
+        "head": "AssertionError: CANARY: isolated mutant was executed"
+      },
+      {
+        "test": "tests.test_camera_evidence::test_blank_provenance_requires_review[spaces-evidence_id]",
+        "head": "AssertionError: CANARY: isolated mutant was executed"
+      },
+      {
+        "test": "tests.test_camera_evidence::test_blank_provenance_requires_review[spaces-test_id]",
+        "head": "AssertionError: CANARY: isolated mutant was executed"
+      },
+      {
+        "test": "tests.test_camera_evidence::test_blank_provenance_requires_review[spaces-interface_version]",
+        "head": "AssertionError: CANARY: isolated mutant was executed"
+      },
+      {
+        "test": "tests.test_camera_evidence::test_blank_provenance_requires_review[spaces-config_hash]",
+        "head": "AssertionError: CANARY: isolated mutant was executed"
+      },
+      {
+        "test": "tests.test_camera_evidence::test_blank_provenance_requires_review[tabs-newline-evidence_id]",
+        "head": "AssertionError: CANARY: isolated mutant was executed"
+      },
+      {
+        "test": "tests.test_camera_evidence::test_blank_provenance_requires_review[tabs-newline-test_id]",
+        "head": "AssertionError: CANARY: isolated mutant was executed"
+      },
+      {
+        "test": "tests.test_camera_evidence::test_blank_provenance_requires_review[tabs-newline-interface_version]",
+        "head": "AssertionError: CANARY: isolated mutant was executed"
+      },
+      {
+        "test": "tests.test_camera_evidence::test_blank_provenance_requires_review[tabs-newline-config_hash]",
+        "head": "AssertionError: CANARY: isolated mutant was executed"
+      },
+      {
+        "test": "tests.test_camera_evidence::test_blank_provenance_requires_review[nonbreaking-space-evidence_id]",
+        "head": "AssertionError: CANARY: isolated mutant was executed"
+      },
+      {
+        "test": "tests.test_camera_evidence::test_blank_provenance_requires_review[nonbreaking-space-test_id]",
+        "head": "AssertionError: CANARY: isolated mutant was executed"
+      },
+      {
+        "test": "tests.test_camera_evidence::test_blank_provenance_requires_review[nonbreaking-space-interface_version]",
+        "head": "AssertionError: CANARY: isolated mutant was executed"
+      },
+      {
+        "test": "tests.test_camera_evidence::test_blank_provenance_requires_review[nonbreaking-space-config_hash]",
+        "head": "AssertionError: CANARY: isolated mutant was executed"
+      },
+      {
+        "test": "tests.test_camera_evidence::test_blank_target_baseline_requires_review[none-interface_version]",
+        "head": "AssertionError: CANARY: isolated mutant was executed"
+      },
+      {
+        "test": "tests.test_camera_evidence::test_blank_target_baseline_requires_review[none-config_hash]",
+        "head": "AssertionError: CANARY: isolated mutant was executed"
+      },
+      {
+        "test": "tests.test_camera_evidence::test_blank_target_baseline_requires_review[empty-interface_version]",
+        "head": "AssertionError: CANARY: isolated mutant was executed"
+      },
+      {
+        "test": "tests.test_camera_evidence::test_blank_target_baseline_requires_review[empty-config_hash]",
+        "head": "AssertionError: CANARY: isolated mutant was executed"
+      },
+      {
+        "test": "tests.test_camera_evidence::test_blank_target_baseline_requires_review[spaces-interface_version]",
+        "head": "AssertionError: CANARY: isolated mutant was executed"
+      },
+      {
+        "test": "tests.test_camera_evidence::test_blank_target_baseline_requires_review[spaces-config_hash]",
+        "head": "AssertionError: CANARY: isolated mutant was executed"
+      },
+      {
+        "test": "tests.test_camera_evidence::test_blank_target_baseline_requires_review[tabs-newline-interface_version]",
+        "head": "AssertionError: CANARY: isolated mutant was executed"
+      },
+      {
+        "test": "tests.test_camera_evidence::test_blank_target_baseline_requires_review[tabs-newline-config_hash]",
+        "head": "AssertionError: CANARY: isolated mutant was executed"
+      },
+      {
+        "test": "tests.test_camera_evidence::test_blank_target_baseline_requires_review[nonbreaking-space-interface_version]",
+        "head": "AssertionError: CANARY: isolated mutant was executed"
+      },
+      {
+        "test": "tests.test_camera_evidence::test_blank_target_baseline_requires_review[nonbreaking-space-config_hash]",
+        "head": "AssertionError: CANARY: isolated mutant was executed"
+      },
+      {
+        "test": "tests.test_camera_evidence::test_matching_blank_evidence_and_baseline_are_not_reusable[interface_version]",
+        "head": "AssertionError: CANARY: isolated mutant was executed"
+      },
+      {
+        "test": "tests.test_camera_evidence::test_matching_blank_evidence_and_baseline_are_not_reusable[config_hash]",
+        "head": "AssertionError: CANARY: isolated mutant was executed"
+      },
+      {
+        "test": "tests.test_camera_evidence::test_nonblank_mismatch_is_not_normalized_into_a_match[different-interface_version]",
+        "head": "AssertionError: CANARY: isolated mutant was executed"
+      },
+      {
+        "test": "tests.test_camera_evidence::test_nonblank_mismatch_is_not_normalized_into_a_match[different-config_hash]",
+        "head": "AssertionError: CANARY: isolated mutant was executed"
+      },
+      {
+        "test": "tests.test_camera_evidence::test_nonblank_mismatch_is_not_normalized_into_a_match[padded-interface_version]",
+        "head": "AssertionError: CANARY: isolated mutant was executed"
+      },
+      {
+        "test": "tests.test_camera_evidence::test_nonblank_mismatch_is_not_normalized_into_a_match[padded-config_hash]",
+        "head": "AssertionError: CANARY: isolated mutant was executed"
+      },
+      {
+        "test": "tests.test_camera_evidence::test_missing_text_preserves_higher_priority_decisions[failed-first]",
+        "head": "AssertionError: CANARY: isolated mutant was executed"
+      },
+      {
+        "test": "tests.test_camera_evidence::test_missing_text_preserves_higher_priority_decisions[inconclusive-first]",
+        "head": "AssertionError: CANARY: isolated mutant was executed"
+      },
+      {
+        "test": "tests.test_camera_evidence::test_missing_text_preserves_higher_priority_decisions[changed-dependency-first]",
+        "head": "AssertionError: CANARY: isolated mutant was executed"
+      },
+      {
+        "test": "tests.test_camera_evidence::test_missing_text_preserves_higher_priority_decisions[known-config-mismatch]",
+        "head": "AssertionError: CANARY: isolated mutant was executed"
+      },
+      {
+        "test": "tests.test_camera_evidence::test_missing_text_preserves_higher_priority_decisions[known-interface-mismatch]",
+        "head": "AssertionError: CANARY: isolated mutant was executed"
+      },
+      {
+        "test": "tests.test_scope_evidence::test_scenario_table[S01]",
+        "head": "AssertionError: CANARY: isolated mutant was executed"
+      },
+      {
+        "test": "tests.test_scope_evidence::test_scenario_table[S02]",
+        "head": "AssertionError: CANARY: isolated mutant was executed"
+      },
+      {
+        "test": "tests.test_scope_evidence::test_scenario_table[S03]",
+        "head": "AssertionError: CANARY: isolated mutant was executed"
+      },
+      {
+        "test": "tests.test_scope_evidence::test_scenario_table[S04]",
+        "head": "AssertionError: CANARY: isolated mutant was executed"
+      },
+      {
+        "test": "tests.test_scope_evidence::test_scenario_table[S05a]",
+        "head": "AssertionError: CANARY: isolated mutant was executed"
+      },
+      {
+        "test": "tests.test_scope_evidence::test_scenario_table[S05b]",
+        "head": "AssertionError: CANARY: isolated mutant was executed"
+      },
+      {
+        "test": "tests.test_scope_evidence::test_scenario_table[S05c]",
+        "head": "AssertionError: CANARY: isolated mutant was executed"
+      },
+      {
+        "test": "tests.test_scope_evidence::test_scenario_table[S05d]",
+        "head": "AssertionError: CANARY: isolated mutant was executed"
+      },
+      {
+        "test": "tests.test_scope_evidence::test_scenario_table[S06]",
+        "head": "AssertionError: CANARY: isolated mutant was executed"
+      },
+      {
+        "test": "tests.test_scope_evidence::test_scenario_table[S06b]",
+        "head": "AssertionError: CANARY: isolated mutant was executed"
+      },
+      {
+        "test": "tests.test_scope_evidence::test_scenario_table[S07]",
+        "head": "AssertionError: CANARY: isolated mutant was executed"
+      },
+      {
+        "test": "tests.test_scope_evidence::test_scenario_table[S07b]",
+        "head": "AssertionError: CANARY: isolated mutant was executed"
+      },
+      {
+        "test": "tests.test_scope_evidence::test_s08_independent",
+        "head": "AssertionError: CANARY: isolated mutant was executed"
+      },
+      {
+        "test": "tests.test_scope_evidence::test_s08_order_independent",
+        "head": "AssertionError: CANARY: isolated mutant was executed"
+      },
+      {
+        "test": "tests.test_scope_evidence::test_s08_removal_independent",
+        "head": "AssertionError: CANARY: isolated mutant was executed"
+      },
+      {
+        "test": "tests.test_scope_evidence::test_s09_no_union_across_records",
+        "head": "AssertionError: CANARY: isolated mutant was executed"
+      },
+      {
+        "test": "tests.test_scope_evidence::test_all_961_nonempty_scope_pairs",
+        "head": "AssertionError: CANARY: isolated mutant was executed"
+      },
+      {
+        "test": "tests.test_scope_evidence::test_template_is_reuse_candidate",
+        "head": "AssertionError: CANARY: isolated mutant was executed"
+      },
+      {
+        "test": "tests.test_scope_evidence::test_scope_gap_never_auto_accepted_with_human_approval_recorded",
+        "head": "AssertionError: CANARY: isolated mutant was executed"
+      }
+    ],
+    "rationale": "Unique indentation-independent injection proves the temporary copied engine is executed; the exact assertion message is required.",
+    "detail": ""
+  },
+  {
+    "id": "R1_disable",
+    "rule": "R1",
+    "expected": "KILLED",
+    "status": "KILLED",
+    "killers": [
+      "tests.test_camera_evidence::test_all_scenarios_match_expected_outcomes_and_rule_ids",
+      "tests.test_camera_evidence::test_fail_and_inconclusive_never_reuse",
+      "tests.test_camera_evidence::test_missing_text_preserves_higher_priority_decisions[failed-first]",
+      "tests.test_camera_evidence::test_missing_text_preserves_higher_priority_decisions[inconclusive-first]",
+      "tests.test_scope_evidence::test_scenario_table[S06]"
+    ],
+    "assertion_failures": [
+      "tests.test_camera_evidence::test_all_scenarios_match_expected_outcomes_and_rule_ids",
+      "tests.test_camera_evidence::test_fail_and_inconclusive_never_reuse",
+      "tests.test_camera_evidence::test_missing_text_preserves_higher_priority_decisions[failed-first]",
+      "tests.test_camera_evidence::test_missing_text_preserves_higher_priority_decisions[inconclusive-first]",
+      "tests.test_scope_evidence::test_scenario_table[S06]"
+    ],
+    "crashes": [],
+    "errors": [],
+    "tests": 75,
+    "skipped": 0,
+    "failure_heads": [
+      {
+        "test": "tests.test_camera_evidence::test_all_scenarios_match_expected_outcomes_and_rule_ids",
+        "head": "AssertionError: assert [('REUSE', 'R...', 'R6'), ...] == [('REUSE', 'R...', 'R1'), ...]"
+      },
+      {
+        "test": "tests.test_camera_evidence::test_fail_and_inconclusive_never_reuse",
+        "head": "AssertionError: assert 'REUSE' == 'REVIEW'"
+      },
+      {
+        "test": "tests.test_camera_evidence::test_missing_text_preserves_higher_priority_decisions[failed-first]",
+        "head": "AssertionError: assert ('REVERIFY', 'R2') == ('REVIEW', 'R1')"
+      },
+      {
+        "test": "tests.test_camera_evidence::test_missing_text_preserves_higher_priority_decisions[inconclusive-first]",
+        "head": "AssertionError: assert ('REVERIFY', 'R2') == ('REVIEW', 'R1')"
+      },
+      {
+        "test": "tests.test_scope_evidence::test_scenario_table[S06]",
+        "head": "AssertionError: assert ('REVERIFY', 'R7') == ('REVIEW', 'R1')"
+      }
+    ],
+    "rationale": "Core non-equivalent behavior mutation; test suite should reject it.",
+    "detail": ""
+  },
+  {
+    "id": "R2_disable",
+    "rule": "R2",
+    "expected": "KILLED",
+    "status": "KILLED",
+    "killers": [
+      "tests.test_camera_evidence::test_all_scenarios_match_expected_outcomes_and_rule_ids",
+      "tests.test_camera_evidence::test_multiple_requirements_get_independent_distinct_dispositions",
+      "tests.test_camera_evidence::test_missing_text_preserves_higher_priority_decisions[changed-dependency-first]",
+      "tests.test_scope_evidence::test_scenario_table[S07b]"
+    ],
+    "assertion_failures": [
+      "tests.test_camera_evidence::test_all_scenarios_match_expected_outcomes_and_rule_ids",
+      "tests.test_camera_evidence::test_multiple_requirements_get_independent_distinct_dispositions",
+      "tests.test_camera_evidence::test_missing_text_preserves_higher_priority_decisions[changed-dependency-first]",
+      "tests.test_scope_evidence::test_scenario_table[S07b]"
+    ],
+    "crashes": [],
+    "errors": [],
+    "tests": 75,
+    "skipped": 0,
+    "failure_heads": [
+      {
+        "test": "tests.test_camera_evidence::test_all_scenarios_match_expected_outcomes_and_rule_ids",
+        "head": "AssertionError: assert [('REUSE', 'R...', 'R1'), ...] == [('REUSE', 'R...', 'R1'), ...]"
+      },
+      {
+        "test": "tests.test_camera_evidence::test_multiple_requirements_get_independent_distinct_dispositions",
+        "head": "AssertionError: assert ['REUSE', 'REUSE', 'REVIEW'] == ['REUSE', 'RE...FY', 'REVIEW']"
+      },
+      {
+        "test": "tests.test_camera_evidence::test_missing_text_preserves_higher_priority_decisions[changed-dependency-first]",
+        "head": "AssertionError: assert ('REVIEW', 'R4') == ('REVERIFY', 'R2')"
+      },
+      {
+        "test": "tests.test_scope_evidence::test_scenario_table[S07b]",
+        "head": "AssertionError: assert ('REVERIFY', 'R7') == ('REVERIFY', 'R2')"
+      }
+    ],
+    "rationale": "Core non-equivalent behavior mutation; test suite should reject it.",
+    "detail": ""
+  },
+  {
+    "id": "R3_unsafe_reuse",
+    "rule": "R3",
+    "expected": "KILLED",
+    "status": "KILLED",
+    "killers": [
+      "tests.test_camera_evidence::test_all_scenarios_match_expected_outcomes_and_rule_ids",
+      "tests.test_camera_evidence::test_mismatched_interface_or_configuration_never_reuses_evidence",
+      "tests.test_camera_evidence::test_nonblank_mismatch_is_not_normalized_into_a_match[different-interface_version]",
+      "tests.test_camera_evidence::test_nonblank_mismatch_is_not_normalized_into_a_match[different-config_hash]",
+      "tests.test_camera_evidence::test_nonblank_mismatch_is_not_normalized_into_a_match[padded-interface_version]",
+      "tests.test_camera_evidence::test_nonblank_mismatch_is_not_normalized_into_a_match[padded-config_hash]",
+      "tests.test_camera_evidence::test_missing_text_preserves_higher_priority_decisions[known-config-mismatch]",
+      "tests.test_camera_evidence::test_missing_text_preserves_higher_priority_decisions[known-interface-mismatch]",
+      "tests.test_scope_evidence::test_scenario_table[S07]"
+    ],
+    "assertion_failures": [
+      "tests.test_camera_evidence::test_all_scenarios_match_expected_outcomes_and_rule_ids",
+      "tests.test_camera_evidence::test_mismatched_interface_or_configuration_never_reuses_evidence",
+      "tests.test_camera_evidence::test_nonblank_mismatch_is_not_normalized_into_a_match[different-interface_version]",
+      "tests.test_camera_evidence::test_nonblank_mismatch_is_not_normalized_into_a_match[different-config_hash]",
+      "tests.test_camera_evidence::test_nonblank_mismatch_is_not_normalized_into_a_match[padded-interface_version]",
+      "tests.test_camera_evidence::test_nonblank_mismatch_is_not_normalized_into_a_match[padded-config_hash]",
+      "tests.test_camera_evidence::test_missing_text_preserves_higher_priority_decisions[known-config-mismatch]",
+      "tests.test_camera_evidence::test_missing_text_preserves_higher_priority_decisions[known-interface-mismatch]",
+      "tests.test_scope_evidence::test_scenario_table[S07]"
+    ],
+    "crashes": [],
+    "errors": [],
+    "tests": 75,
+    "skipped": 0,
+    "failure_heads": [
+      {
+        "test": "tests.test_camera_evidence::test_all_scenarios_match_expected_outcomes_and_rule_ids",
+        "head": "AssertionError: assert [('REUSE', 'R...', 'R1'), ...] == [('REUSE', 'R...', 'R1'), ...]"
+      },
+      {
+        "test": "tests.test_camera_evidence::test_mismatched_interface_or_configuration_never_reuses_evidence",
+        "head": "AssertionError: ('EO-REQ-001', 'interface_version')"
+      },
+      {
+        "test": "tests.test_camera_evidence::test_nonblank_mismatch_is_not_normalized_into_a_match[different-interface_version]",
+        "head": "AssertionError: assert ('REUSE', 'R3') == ('REVERIFY', 'R3')"
+      },
+      {
+        "test": "tests.test_camera_evidence::test_nonblank_mismatch_is_not_normalized_into_a_match[different-config_hash]",
+        "head": "AssertionError: assert ('REUSE', 'R3') == ('REVERIFY', 'R3')"
+      },
+      {
+        "test": "tests.test_camera_evidence::test_nonblank_mismatch_is_not_normalized_into_a_match[padded-interface_version]",
+        "head": "AssertionError: assert ('REUSE', 'R3') == ('REVERIFY', 'R3')"
+      },
+      {
+        "test": "tests.test_camera_evidence::test_nonblank_mismatch_is_not_normalized_into_a_match[padded-config_hash]",
+        "head": "AssertionError: assert ('REUSE', 'R3') == ('REVERIFY', 'R3')"
+      },
+      {
+        "test": "tests.test_camera_evidence::test_missing_text_preserves_higher_priority_decisions[known-config-mismatch]",
+        "head": "AssertionError: assert ('REUSE', 'R3') == ('REVERIFY', 'R3')"
+      },
+      {
+        "test": "tests.test_camera_evidence::test_missing_text_preserves_higher_priority_decisions[known-interface-mismatch]",
+        "head": "AssertionError: assert ('REUSE', 'R3') == ('REVERIFY', 'R3')"
+      },
+      {
+        "test": "tests.test_scope_evidence::test_scenario_table[S07]",
+        "head": "AssertionError: assert ('REUSE', 'R3') == ('REVERIFY', 'R3')"
+      }
+    ],
+    "rationale": "Core non-equivalent behavior mutation; test suite should reject it.",
+    "detail": ""
+  },
+  {
+    "id": "R4_drop_config_hash",
+    "rule": "R4",
+    "expected": "KILLED",
+    "status": "KILLED",
+    "killers": [
+      "tests.test_camera_evidence::test_missing_config_hash_requires_review_even_with_other_evidence_valid",
+      "tests.test_camera_evidence::test_blank_provenance_requires_review[none-config_hash]",
+      "tests.test_camera_evidence::test_blank_provenance_requires_review[empty-config_hash]",
+      "tests.test_camera_evidence::test_blank_provenance_requires_review[spaces-config_hash]",
+      "tests.test_camera_evidence::test_blank_provenance_requires_review[tabs-newline-config_hash]",
+      "tests.test_camera_evidence::test_blank_provenance_requires_review[nonbreaking-space-config_hash]"
+    ],
+    "assertion_failures": [
+      "tests.test_camera_evidence::test_missing_config_hash_requires_review_even_with_other_evidence_valid",
+      "tests.test_camera_evidence::test_blank_provenance_requires_review[none-config_hash]",
+      "tests.test_camera_evidence::test_blank_provenance_requires_review[empty-config_hash]",
+      "tests.test_camera_evidence::test_blank_provenance_requires_review[spaces-config_hash]",
+      "tests.test_camera_evidence::test_blank_provenance_requires_review[tabs-newline-config_hash]",
+      "tests.test_camera_evidence::test_blank_provenance_requires_review[nonbreaking-space-config_hash]"
+    ],
+    "crashes": [],
+    "errors": [],
+    "tests": 75,
+    "skipped": 0,
+    "failure_heads": [
+      {
+        "test": "tests.test_camera_evidence::test_missing_config_hash_requires_review_even_with_other_evidence_valid",
+        "head": "AssertionError: assert 'REUSE' == 'REVIEW'"
+      },
+      {
+        "test": "tests.test_camera_evidence::test_blank_provenance_requires_review[none-config_hash]",
+        "head": "AssertionError: assert ('REUSE', 'R6') == ('REVIEW', 'R4')"
+      },
+      {
+        "test": "tests.test_camera_evidence::test_blank_provenance_requires_review[empty-config_hash]",
+        "head": "AssertionError: assert ('REUSE', 'R6') == ('REVIEW', 'R4')"
+      },
+      {
+        "test": "tests.test_camera_evidence::test_blank_provenance_requires_review[spaces-config_hash]",
+        "head": "AssertionError: assert ('REUSE', 'R6') == ('REVIEW', 'R4')"
+      },
+      {
+        "test": "tests.test_camera_evidence::test_blank_provenance_requires_review[tabs-newline-config_hash]",
+        "head": "AssertionError: assert ('REUSE', 'R6') == ('REVIEW', 'R4')"
+      },
+      {
+        "test": "tests.test_camera_evidence::test_blank_provenance_requires_review[nonbreaking-space-config_hash]",
+        "head": "AssertionError: assert ('REUSE', 'R6') == ('REVIEW', 'R4')"
+      }
+    ],
+    "rationale": "A missing config hash must remain REVIEW; tests should detect omission without triggering a date crash.",
+    "detail": ""
+  },
+  {
+    "id": "R5_disable",
+    "rule": "R5",
+    "expected": "KILLED",
+    "status": "KILLED",
+    "killers": [
+      "tests.test_camera_evidence::test_all_scenarios_match_expected_outcomes_and_rule_ids",
+      "tests.test_camera_evidence::test_missing_and_future_dates_route_to_review",
+      "tests.test_camera_evidence::test_multiple_requirements_get_independent_distinct_dispositions",
+      "tests.test_scope_evidence::test_scenario_table[S06b]"
+    ],
+    "assertion_failures": [
+      "tests.test_camera_evidence::test_all_scenarios_match_expected_outcomes_and_rule_ids",
+      "tests.test_camera_evidence::test_missing_and_future_dates_route_to_review",
+      "tests.test_camera_evidence::test_multiple_requirements_get_independent_distinct_dispositions",
+      "tests.test_scope_evidence::test_scenario_table[S06b]"
+    ],
+    "crashes": [],
+    "errors": [],
+    "tests": 75,
+    "skipped": 0,
+    "failure_heads": [
+      {
+        "test": "tests.test_camera_evidence::test_all_scenarios_match_expected_outcomes_and_rule_ids",
+        "head": "AssertionError: assert [('REUSE', 'R...', 'R1'), ...] == [('REUSE', 'R...', 'R1'), ...]"
+      },
+      {
+        "test": "tests.test_camera_evidence::test_missing_and_future_dates_route_to_review",
+        "head": "AssertionError: assert 'REUSE' == 'REVIEW'"
+      },
+      {
+        "test": "tests.test_camera_evidence::test_multiple_requirements_get_independent_distinct_dispositions",
+        "head": "AssertionError: assert ['REUSE', 'REVERIFY', 'REUSE'] == ['REUSE', 'RE...FY', 'REVIEW']"
+      },
+      {
+        "test": "tests.test_scope_evidence::test_scenario_table[S06b]",
+        "head": "AssertionError: assert ('REVERIFY', 'R7') == ('REVIEW', 'R5')"
+      }
+    ],
+    "rationale": "Core non-equivalent behavior mutation; test suite should reject it.",
+    "detail": ""
+  },
+  {
+    "id": "R6_wrong_label",
+    "rule": "R6",
+    "expected": "KILLED",
+    "status": "KILLED",
+    "killers": [
+      "tests.test_camera_evidence::test_all_scenarios_match_expected_outcomes_and_rule_ids",
+      "tests.test_camera_evidence::test_multiple_requirements_get_independent_distinct_dispositions",
+      "tests.test_scope_evidence::test_scenario_table[S01]",
+      "tests.test_scope_evidence::test_scenario_table[S03]",
+      "tests.test_scope_evidence::test_s08_independent",
+      "tests.test_scope_evidence::test_s08_order_independent",
+      "tests.test_scope_evidence::test_s08_removal_independent",
+      "tests.test_scope_evidence::test_s09_no_union_across_records",
+      "tests.test_scope_evidence::test_all_961_nonempty_scope_pairs",
+      "tests.test_scope_evidence::test_template_is_reuse_candidate"
+    ],
+    "assertion_failures": [
+      "tests.test_camera_evidence::test_all_scenarios_match_expected_outcomes_and_rule_ids",
+      "tests.test_camera_evidence::test_multiple_requirements_get_independent_distinct_dispositions",
+      "tests.test_scope_evidence::test_scenario_table[S01]",
+      "tests.test_scope_evidence::test_scenario_table[S03]",
+      "tests.test_scope_evidence::test_s08_independent",
+      "tests.test_scope_evidence::test_s08_order_independent",
+      "tests.test_scope_evidence::test_s08_removal_independent",
+      "tests.test_scope_evidence::test_s09_no_union_across_records",
+      "tests.test_scope_evidence::test_all_961_nonempty_scope_pairs",
+      "tests.test_scope_evidence::test_template_is_reuse_candidate"
+    ],
+    "crashes": [],
+    "errors": [],
+    "tests": 75,
+    "skipped": 0,
+    "failure_heads": [
+      {
+        "test": "tests.test_camera_evidence::test_all_scenarios_match_expected_outcomes_and_rule_ids",
+        "head": "AssertionError: assert [('REVIEW', '...', 'R1'), ...] == [('REUSE', 'R...', 'R1'), ...]"
+      },
+      {
+        "test": "tests.test_camera_evidence::test_multiple_requirements_get_independent_distinct_dispositions",
+        "head": "AssertionError: assert ['REVIEW', 'R...FY', 'REVIEW'] == ['REUSE', 'RE...FY', 'REVIEW']"
+      },
+      {
+        "test": "tests.test_scope_evidence::test_scenario_table[S01]",
+        "head": "AssertionError: assert ('REVIEW', 'R6') == ('REUSE', 'R6')"
+      },
+      {
+        "test": "tests.test_scope_evidence::test_scenario_table[S03]",
+        "head": "AssertionError: assert ('REVIEW', 'R6') == ('REUSE', 'R6')"
+      },
+      {
+        "test": "tests.test_scope_evidence::test_s08_independent",
+        "head": "AssertionError: assert {'REQ-A': ('R...EVIEW', 'R4')} == {'REQ-A': ('R...EVIEW', 'R4')}"
+      },
+      {
+        "test": "tests.test_scope_evidence::test_s08_order_independent",
+        "head": "AssertionError: assert {'REQ-A': ('R...EVIEW', 'R4')} == {'REQ-A': ('R...EVIEW', 'R4')}"
+      },
+      {
+        "test": "tests.test_scope_evidence::test_s08_removal_independent",
+        "head": "AssertionError: assert {'REQ-A': ('R...EVIEW', 'R4')} == {'REQ-A': ('R...EVIEW', 'R4')}"
+      },
+      {
+        "test": "tests.test_scope_evidence::test_s09_no_union_across_records",
+        "head": "AssertionError: assert ('REVIEW', 'R6') == ('REUSE', 'R6')"
+      },
+      {
+        "test": "tests.test_scope_evidence::test_all_961_nonempty_scope_pairs",
+        "head": "AssertionError: (1, 1)"
+      },
+      {
+        "test": "tests.test_scope_evidence::test_template_is_reuse_candidate",
+        "head": "AssertionError: assert ('REVIEW', 'R6') == ('REUSE', 'R6')"
+      }
+    ],
+    "rationale": "Core non-equivalent behavior mutation; test suite should reject it.",
+    "detail": ""
+  },
+  {
+    "id": "R7_disable",
+    "rule": "R7",
+    "expected": "KILLED",
+    "status": "KILLED",
+    "killers": [
+      "tests.test_scope_evidence::test_scenario_table[S02]",
+      "tests.test_scope_evidence::test_scenario_table[S04]",
+      "tests.test_scope_evidence::test_s08_independent",
+      "tests.test_scope_evidence::test_s08_order_independent",
+      "tests.test_scope_evidence::test_s08_removal_independent",
+      "tests.test_scope_evidence::test_s09_no_union_across_records",
+      "tests.test_scope_evidence::test_all_961_nonempty_scope_pairs",
+      "tests.test_scope_evidence::test_scope_gap_never_auto_accepted_with_human_approval_recorded"
+    ],
+    "assertion_failures": [
+      "tests.test_scope_evidence::test_scenario_table[S02]",
+      "tests.test_scope_evidence::test_scenario_table[S04]",
+      "tests.test_scope_evidence::test_s08_independent",
+      "tests.test_scope_evidence::test_s08_order_independent",
+      "tests.test_scope_evidence::test_s08_removal_independent",
+      "tests.test_scope_evidence::test_s09_no_union_across_records",
+      "tests.test_scope_evidence::test_all_961_nonempty_scope_pairs",
+      "tests.test_scope_evidence::test_scope_gap_never_auto_accepted_with_human_approval_recorded"
+    ],
+    "crashes": [],
+    "errors": [],
+    "tests": 75,
+    "skipped": 0,
+    "failure_heads": [
+      {
+        "test": "tests.test_scope_evidence::test_scenario_table[S02]",
+        "head": "AssertionError: assert ('REUSE', 'R6') == ('REVERIFY', 'R7')"
+      },
+      {
+        "test": "tests.test_scope_evidence::test_scenario_table[S04]",
+        "head": "AssertionError: assert ('REUSE', 'R6') == ('REVERIFY', 'R7')"
+      },
+      {
+        "test": "tests.test_scope_evidence::test_s08_independent",
+        "head": "AssertionError: assert {'REQ-A': ('R...EVIEW', 'R4')} == {'REQ-A': ('R...EVIEW', 'R4')}"
+      },
+      {
+        "test": "tests.test_scope_evidence::test_s08_order_independent",
+        "head": "AssertionError: assert {'REQ-A': ('R...EVIEW', 'R4')} == {'REQ-A': ('R...EVIEW', 'R4')}"
+      },
+      {
+        "test": "tests.test_scope_evidence::test_s08_removal_independent",
+        "head": "AssertionError: assert {'REQ-B': ('R...EVIEW', 'R4')} == {'REQ-B': ('R...EVIEW', 'R4')}"
+      },
+      {
+        "test": "tests.test_scope_evidence::test_s09_no_union_across_records",
+        "head": "AssertionError: assert [('REUSE', 'R...REUSE', 'R6')] == [('REVERIFY',...ERIFY', 'R7')]"
+      },
+      {
+        "test": "tests.test_scope_evidence::test_all_961_nonempty_scope_pairs",
+        "head": "AssertionError: (1, 2)"
+      },
+      {
+        "test": "tests.test_scope_evidence::test_scope_gap_never_auto_accepted_with_human_approval_recorded",
+        "head": "AssertionError: assert ('REUSE', 'R6', False) == ('REVERIFY', 'R7', False)"
+      }
+    ],
+    "rationale": "Non-equivalent scope-coverage mutation; existing scenario and exhaustive tests should reject it.",
+    "detail": ""
+  },
+  {
+    "id": "R7_nonempty_intersection",
+    "rule": "R7",
+    "expected": "KILLED",
+    "status": "KILLED",
+    "killers": [
+      "tests.test_camera_evidence::test_all_scenarios_match_expected_outcomes_and_rule_ids",
+      "tests.test_camera_evidence::test_multiple_requirements_get_independent_distinct_dispositions",
+      "tests.test_scope_evidence::test_scenario_table[S01]",
+      "tests.test_scope_evidence::test_scenario_table[S03]",
+      "tests.test_scope_evidence::test_s08_independent",
+      "tests.test_scope_evidence::test_s08_order_independent",
+      "tests.test_scope_evidence::test_s08_removal_independent",
+      "tests.test_scope_evidence::test_s09_no_union_across_records",
+      "tests.test_scope_evidence::test_all_961_nonempty_scope_pairs",
+      "tests.test_scope_evidence::test_template_is_reuse_candidate"
+    ],
+    "assertion_failures": [
+      "tests.test_camera_evidence::test_all_scenarios_match_expected_outcomes_and_rule_ids",
+      "tests.test_camera_evidence::test_multiple_requirements_get_independent_distinct_dispositions",
+      "tests.test_scope_evidence::test_scenario_table[S01]",
+      "tests.test_scope_evidence::test_scenario_table[S03]",
+      "tests.test_scope_evidence::test_s08_independent",
+      "tests.test_scope_evidence::test_s08_order_independent",
+      "tests.test_scope_evidence::test_s08_removal_independent",
+      "tests.test_scope_evidence::test_s09_no_union_across_records",
+      "tests.test_scope_evidence::test_all_961_nonempty_scope_pairs",
+      "tests.test_scope_evidence::test_template_is_reuse_candidate"
+    ],
+    "crashes": [],
+    "errors": [],
+    "tests": 75,
+    "skipped": 0,
+    "failure_heads": [
+      {
+        "test": "tests.test_camera_evidence::test_all_scenarios_match_expected_outcomes_and_rule_ids",
+        "head": "AssertionError: assert [('REVERIFY',...', 'R1'), ...] == [('REUSE', 'R...', 'R1'), ...]"
+      },
+      {
+        "test": "tests.test_camera_evidence::test_multiple_requirements_get_independent_distinct_dispositions",
+        "head": "AssertionError: assert ['REVERIFY', ...FY', 'REVIEW'] == ['REUSE', 'RE...FY', 'REVIEW']"
+      },
+      {
+        "test": "tests.test_scope_evidence::test_scenario_table[S01]",
+        "head": "AssertionError: assert ('REVERIFY', 'R7') == ('REUSE', 'R6')"
+      },
+      {
+        "test": "tests.test_scope_evidence::test_scenario_table[S03]",
+        "head": "AssertionError: assert ('REVERIFY', 'R7') == ('REUSE', 'R6')"
+      },
+      {
+        "test": "tests.test_scope_evidence::test_s08_independent",
+        "head": "AssertionError: assert {'REQ-A': ('R...EVIEW', 'R4')} == {'REQ-A': ('R...EVIEW', 'R4')}"
+      },
+      {
+        "test": "tests.test_scope_evidence::test_s08_order_independent",
+        "head": "AssertionError: assert {'REQ-A': ('R...EVIEW', 'R4')} == {'REQ-A': ('R...EVIEW', 'R4')}"
+      },
+      {
+        "test": "tests.test_scope_evidence::test_s08_removal_independent",
+        "head": "AssertionError: assert {'REQ-A': ('R...EVIEW', 'R4')} == {'REQ-A': ('R...EVIEW', 'R4')}"
+      },
+      {
+        "test": "tests.test_scope_evidence::test_s09_no_union_across_records",
+        "head": "AssertionError: assert ('REVERIFY', 'R7') == ('REUSE', 'R6')"
+      },
+      {
+        "test": "tests.test_scope_evidence::test_all_961_nonempty_scope_pairs",
+        "head": "AssertionError: (1, 1)"
+      },
+      {
+        "test": "tests.test_scope_evidence::test_template_is_reuse_candidate",
+        "head": "AssertionError: assert ('REVERIFY', 'R7') == ('REUSE', 'R6')"
+      }
+    ],
+    "rationale": "Non-equivalent scope-coverage mutation; existing scenario and exhaustive tests should reject it.",
+    "detail": ""
+  },
+  {
+    "id": "R7_subset_direction_swapped",
+    "rule": "R7",
+    "expected": "KILLED",
+    "status": "KILLED",
+    "killers": [
+      "tests.test_scope_evidence::test_scenario_table[S02]",
+      "tests.test_scope_evidence::test_scenario_table[S03]",
+      "tests.test_scope_evidence::test_s08_independent",
+      "tests.test_scope_evidence::test_s08_order_independent",
+      "tests.test_scope_evidence::test_s08_removal_independent",
+      "tests.test_scope_evidence::test_s09_no_union_across_records",
+      "tests.test_scope_evidence::test_all_961_nonempty_scope_pairs",
+      "tests.test_scope_evidence::test_scope_gap_never_auto_accepted_with_human_approval_recorded"
+    ],
+    "assertion_failures": [
+      "tests.test_scope_evidence::test_scenario_table[S02]",
+      "tests.test_scope_evidence::test_scenario_table[S03]",
+      "tests.test_scope_evidence::test_s08_independent",
+      "tests.test_scope_evidence::test_s08_order_independent",
+      "tests.test_scope_evidence::test_s08_removal_independent",
+      "tests.test_scope_evidence::test_s09_no_union_across_records",
+      "tests.test_scope_evidence::test_all_961_nonempty_scope_pairs",
+      "tests.test_scope_evidence::test_scope_gap_never_auto_accepted_with_human_approval_recorded"
+    ],
+    "crashes": [],
+    "errors": [],
+    "tests": 75,
+    "skipped": 0,
+    "failure_heads": [
+      {
+        "test": "tests.test_scope_evidence::test_scenario_table[S02]",
+        "head": "AssertionError: assert ('REUSE', 'R6') == ('REVERIFY', 'R7')"
+      },
+      {
+        "test": "tests.test_scope_evidence::test_scenario_table[S03]",
+        "head": "AssertionError: assert ('REVERIFY', 'R7') == ('REUSE', 'R6')"
+      },
+      {
+        "test": "tests.test_scope_evidence::test_s08_independent",
+        "head": "AssertionError: assert {'REQ-A': ('R...EVIEW', 'R4')} == {'REQ-A': ('R...EVIEW', 'R4')}"
+      },
+      {
+        "test": "tests.test_scope_evidence::test_s08_order_independent",
+        "head": "AssertionError: assert {'REQ-A': ('R...EVIEW', 'R4')} == {'REQ-A': ('R...EVIEW', 'R4')}"
+      },
+      {
+        "test": "tests.test_scope_evidence::test_s08_removal_independent",
+        "head": "AssertionError: assert {'REQ-B': ('R...EVIEW', 'R4')} == {'REQ-B': ('R...EVIEW', 'R4')}"
+      },
+      {
+        "test": "tests.test_scope_evidence::test_s09_no_union_across_records",
+        "head": "AssertionError: assert [('REUSE', 'R...REUSE', 'R6')] == [('REVERIFY',...ERIFY', 'R7')]"
+      },
+      {
+        "test": "tests.test_scope_evidence::test_all_961_nonempty_scope_pairs",
+        "head": "AssertionError: (1, 3)"
+      },
+      {
+        "test": "tests.test_scope_evidence::test_scope_gap_never_auto_accepted_with_human_approval_recorded",
+        "head": "AssertionError: assert ('REUSE', 'R6', False) == ('REVERIFY', 'R7', False)"
+      }
+    ],
+    "rationale": "Non-equivalent scope-coverage mutation; existing scenario and exhaustive tests should reject it.",
+    "detail": ""
+  },
+  {
+    "id": "R7_subset_to_equality",
+    "rule": "R7",
+    "expected": "KILLED",
+    "status": "KILLED",
+    "killers": [
+      "tests.test_scope_evidence::test_scenario_table[S03]",
+      "tests.test_scope_evidence::test_all_961_nonempty_scope_pairs"
+    ],
+    "assertion_failures": [
+      "tests.test_scope_evidence::test_scenario_table[S03]",
+      "tests.test_scope_evidence::test_all_961_nonempty_scope_pairs"
+    ],
+    "crashes": [],
+    "errors": [],
+    "tests": 75,
+    "skipped": 0,
+    "failure_heads": [
+      {
+        "test": "tests.test_scope_evidence::test_scenario_table[S03]",
+        "head": "AssertionError: assert ('REVERIFY', 'R7') == ('REUSE', 'R6')"
+      },
+      {
+        "test": "tests.test_scope_evidence::test_all_961_nonempty_scope_pairs",
+        "head": "AssertionError: (1, 3)"
+      }
+    ],
+    "rationale": "Non-equivalent scope-coverage mutation; existing scenario and exhaustive tests should reject it.",
+    "detail": ""
+  },
+  {
+    "id": "R7_wrong_label",
+    "rule": "R7",
+    "expected": "KILLED",
+    "status": "KILLED",
+    "killers": [
+      "tests.test_scope_evidence::test_scenario_table[S02]",
+      "tests.test_scope_evidence::test_scenario_table[S04]",
+      "tests.test_scope_evidence::test_s08_independent",
+      "tests.test_scope_evidence::test_s08_order_independent",
+      "tests.test_scope_evidence::test_s08_removal_independent",
+      "tests.test_scope_evidence::test_s09_no_union_across_records",
+      "tests.test_scope_evidence::test_all_961_nonempty_scope_pairs",
+      "tests.test_scope_evidence::test_scope_gap_never_auto_accepted_with_human_approval_recorded"
+    ],
+    "assertion_failures": [
+      "tests.test_scope_evidence::test_scenario_table[S02]",
+      "tests.test_scope_evidence::test_scenario_table[S04]",
+      "tests.test_scope_evidence::test_s08_independent",
+      "tests.test_scope_evidence::test_s08_order_independent",
+      "tests.test_scope_evidence::test_s08_removal_independent",
+      "tests.test_scope_evidence::test_s09_no_union_across_records",
+      "tests.test_scope_evidence::test_all_961_nonempty_scope_pairs",
+      "tests.test_scope_evidence::test_scope_gap_never_auto_accepted_with_human_approval_recorded"
+    ],
+    "crashes": [],
+    "errors": [],
+    "tests": 75,
+    "skipped": 0,
+    "failure_heads": [
+      {
+        "test": "tests.test_scope_evidence::test_scenario_table[S02]",
+        "head": "AssertionError: assert ('REVERIFY', 'R6') == ('REVERIFY', 'R7')"
+      },
+      {
+        "test": "tests.test_scope_evidence::test_scenario_table[S04]",
+        "head": "AssertionError: assert ('REVERIFY', 'R6') == ('REVERIFY', 'R7')"
+      },
+      {
+        "test": "tests.test_scope_evidence::test_s08_independent",
+        "head": "AssertionError: assert {'REQ-A': ('R...EVIEW', 'R4')} == {'REQ-A': ('R...EVIEW', 'R4')}"
+      },
+      {
+        "test": "tests.test_scope_evidence::test_s08_order_independent",
+        "head": "AssertionError: assert {'REQ-A': ('R...EVIEW', 'R4')} == {'REQ-A': ('R...EVIEW', 'R4')}"
+      },
+      {
+        "test": "tests.test_scope_evidence::test_s08_removal_independent",
+        "head": "AssertionError: assert {'REQ-B': ('R...EVIEW', 'R4')} == {'REQ-B': ('R...EVIEW', 'R4')}"
+      },
+      {
+        "test": "tests.test_scope_evidence::test_s09_no_union_across_records",
+        "head": "AssertionError: assert [('REVERIFY',...ERIFY', 'R6')] == [('REVERIFY',...ERIFY', 'R7')]"
+      },
+      {
+        "test": "tests.test_scope_evidence::test_all_961_nonempty_scope_pairs",
+        "head": "AssertionError: (1, 2)"
+      },
+      {
+        "test": "tests.test_scope_evidence::test_scope_gap_never_auto_accepted_with_human_approval_recorded",
+        "head": "AssertionError: assert ('REVERIFY', 'R6', False) == ('REVERIFY', 'R7', False)"
+      }
+    ],
+    "rationale": "Non-equivalent scope-coverage mutation; existing scenario and exhaustive tests should reject it.",
+    "detail": ""
+  }
+]
