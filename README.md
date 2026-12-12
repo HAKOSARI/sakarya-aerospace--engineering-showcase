@@ -6,7 +6,7 @@
 
 **The problem:** A UAV EO-camera interface changes. Which existing verification evidence may be reused, which needs review, and which must be rerun?
 
-**Try it in 5 minutes:** [Open the no-install R1–R7 browser demo](examples/change-impact-demo/web/index.html) (on GitHub, click **Download raw file** and open it locally; live demo: https://github.io). Choose a scenario, change a configuration or scope field, then press **Evaluate**. The page is entirely client-side and uses fabricated examples. For an audited executable reference, run the Python tests below.
+**Try it in 5 minutes:** [Open the no-install R1–R7 browser demo](examples/change-impact-demo/web/index.html) (on GitHub, click **Download raw file** and open it locally; live demo: https://hakosari.github.io/sakarya-aerospace--engineering-showcase/). Choose a scenario, change a configuration or scope field, then press **Evaluate**. The page is entirely client-side and uses fabricated examples. For an audited executable reference, run the Python tests below.
 
 **Run the reference engine (Python 3.10+):**
 
