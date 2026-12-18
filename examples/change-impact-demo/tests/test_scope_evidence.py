@@ -9,7 +9,7 @@ import pytest
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "src"))
 sys.path.insert(0, str(ROOT / "data"))
-from camera_evidence import RULE_IDS, assess_cases, recommend  # noqa: E402
+from camera_evidence import RULE_IDS, SUBSYSTEM_IDS, assess_cases, recommend  # noqa: E402
 from generate_camera_cases import generate  # noqa: E402
 from test_camera_evidence import build  # noqa: E402
 
@@ -29,6 +29,7 @@ def make_case(req_scope, tested_scope, req_id="REQ-S", case_overrides=None, **ev
 
 def result_of(case):
     rec = recommend(case, BASELINE)
+    assert rec.accepted is False
     return rec.outcome, rec.rule_id
 
 SCENARIOS = [
@@ -82,6 +83,7 @@ def test_s09_no_union_across_records():
     assert result_of(joint) == ("REUSE", "R6")
 
 def test_all_961_nonempty_scope_pairs():
+    assert frozenset(VOCAB) == SUBSYSTEM_IDS
     # Use explicit bit masks as the oracle, separate from the engine's set subtraction.
     for required in range(1, 1 << len(VOCAB)):
         for tested in range(1, 1 << len(VOCAB)):
