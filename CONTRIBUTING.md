@@ -37,17 +37,9 @@ The simple change-impact example is available on `main` under `examples/change-i
 python -m unittest discover -s examples/change-impact-demo/tests -p 'test_change_impact.py' -v
 ```
 
-The camera-specific R1–R6 example currently lives in [draft PR #2](https://github.com/HAKOSARI/sakarya-aerospace--engineering-showcase/pull/2), rather than being assumed present on `main`. To work on its tests, select that branch explicitly and follow its README.
 
-### Suggested 30-minute first-contribution workshop
 
-- **0–5 min:** Explain the synthetic demonstration and why PASS is not engineering acceptance.
-- **5–10 min:** Open an issue, read scope and expected result, fork the public repository.
-- **10–20 min:** Make one small documentation/diagram change or run the simple demo tests.
-- **20–27 min:** Open a Pull Request, cite the issue and state what was verified.
-- **27–30 min:** Review one PR together and identify follow-up questions.
 
-The workshop is optional and is not a promise of employment, internship, academic credit or endorsement.
 
 ### Contribution rights and review
 
@@ -56,3 +48,30 @@ By submitting material, you confirm you have the right to contribute it under th
 A DCO `Signed-off-by` policy is **not currently required**. If the maintainers decide to introduce one, the policy and instructions must first be documented and communicated.
 
 CI test success is not engineering approval, qualification or certification. Human review is required for decisions and merges.
+
+## Your first 30–90 minutes
+
+1. Pick an unassigned [good first issue](https://github.com/HAKOSARI/sakarya-aerospace--engineering-showcase/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22). Comment with your proposed scope before starting.
+2. Fork the repository, create a topic branch, and make **one** small, reviewable change.
+3. For Python changes, run `python -m pytest -q tests/test_camera_evidence.py tests/test_scope_evidence.py` from `examples/change-impact-demo`. For documentation changes, check links and explain what you changed.
+4. Open a PR describing **problem, change, test evidence, and limitations**. A maintainer will review; review timing is not guaranteed.
+
+### Suggested 30-minute workshop
+
+- **0–5 min:** Read the public README Quick Start and distinguish synthetic software evidence from engineering acceptance.
+- **5–10 min:** Choose a `good first issue` and fork the repository.
+- **10–20 min:** Make one small documentation improvement or add a synthetic test.
+- **20–27 min:** Run applicable checks and open a PR with the exact commands and results.
+- **27–30 min:** Review the PR description and identify follow-up questions. Maintainer approval is required for merge.
+
+The workshop is optional and is not a promise of employment, internship, academic credit or endorsement.
+
+The R1–R7 camera implementation from [PR #2](https://github.com/HAKOSARI/sakarya-aerospace--engineering-showcase/pull/2) is already included on `main` through the integration history; it is not an unmerged draft dependency. Use the current `main` files and tests as the reference baseline.
+
+### Suggested starter tasks
+
+- **30 min:** Improve one confusing R1–R7 term in the README; link to the reference code and explain why.
+- **45–60 min:** Add a synthetic boundary-case assertion (e.g. scope, future date) without weakening existing tests.
+- **60–90 min:** Improve keyboard accessibility or explanatory copy in the no-install browser demo.
+
+Never paste private laboratory files, real customer datasets, export-controlled material, API tokens, or personal data into public issues or PRs. Contributions are voluntary; no reward, internship, employment, or merge acceptance is promised.

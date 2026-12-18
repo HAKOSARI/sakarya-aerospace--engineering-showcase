@@ -12,7 +12,7 @@ A PASS result is not automatic acceptance. All public examples use synthetic dat
 
 - Public systems-engineering explanations and traceability walkthroughs.
 - Small executable navigation-interface change-impact demonstrator.
-- Synthetic UAV EO-camera interface case, R1–R6 advisory engine, nine seeded scenarios and automated tests **under review in [draft PR #2](https://github.com/HAKOSARI/sakarya-aerospace--engineering-showcase/pull/2)**. Until PR #2 merges, these files may only be present on its development branch; do not assume they are on `main`.
+- Synthetic EO-camera case and R1–R7 advisory engine on `main`. The scope rule R7 runs after the evidence-age check R5 and before the reuse rule R6. [Source and verified tests](docs/evidence-audit-2026-12-03.md).
 
 ## Ways to contribute
 
@@ -21,8 +21,8 @@ A PASS result is not automatic acceptance. All public examples use synthetic dat
 | Beginner | Translate / improve documentation and technical terminology | [#3](https://github.com/HAKOSARI/sakarya-aerospace--engineering-showcase/issues/3) |
 | Beginner | Create or generate an inspectable rule-flow diagram | [#4](https://github.com/HAKOSARI/sakarya-aerospace--engineering-showcase/issues/4) |
 | Intermediate | Propose a second synthetic subsystem case (data link or mission computer) | [#5](https://github.com/HAKOSARI/sakarya-aerospace--engineering-showcase/issues/5) |
-| Intermediate / advanced | Specify and test candidate R7+ decision rules | [#6](https://github.com/HAKOSARI/sakarya-aerospace--engineering-showcase/issues/6) |
-| Advanced | Automate isolated R1–R6 mutation experiments and clean reruns | [#7](https://github.com/HAKOSARI/sakarya-aerospace--engineering-showcase/issues/7) |
+| Intermediate / advanced | Propose and test additional rules beyond the implemented R7 | [#6](https://github.com/HAKOSARI/sakarya-aerospace--engineering-showcase/issues/6) |
+| Advanced | Extend the R1–R7 mutation catalog and verify clean reruns | [#7](https://github.com/HAKOSARI/sakarya-aerospace--engineering-showcase/issues/7) |
 
 ## Suggested phases
 
@@ -31,7 +31,7 @@ A PASS result is not automatic acceptance. All public examples use synthetic dat
 3. **Synthetic breadth:** review a new data-link or mission-computer interface case; keep scope and assumptions explicit.
 4. **Community validation:** review external issues/PRs, improve reproducibility, and publish what was tested and what remains conceptual.
 
-These are directions, **not delivery commitments**. No R7+ implementation, new subsystem qualification, real flight testing or accredited verification is claimed.
+These proposals cover future synthetic software experiments. Subsystem qualification, flight testing and accredited verification require separate evidence.
 
 ## Contribution process
 
