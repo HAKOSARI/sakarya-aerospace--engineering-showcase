@@ -133,8 +133,8 @@ This camera case **illustrates how the same reasoning pattern can be applied** t
 
 **Sakarya Aerospace / SUHAVX — Open engineering • Reproducible evidence • Human-reviewed decisions.**
 
-## Executable coverage and limitations (PR #2)
+## Executable camera rules on main
 
-The new companion module `examples/change-impact-demo/src/camera_evidence.py` implements provisional rules **R1–R6**: R1 failed/inconclusive → REVIEW; R2 traced change → REVERIFY; R3 known interface/configuration mismatch → REVERIFY; R4 missing evidence identity/version/configuration/date → REVIEW; R5 out-of-window date → REVIEW; R6 matching PASS evidence → REUSE candidate. See [demo README](../examples/change-impact-demo/README.md) for the status table and pytest commands.
+The camera engine evaluates **R1 → R2 → R3 → R4 → R5 → R7 → R6**. R1 sends failed or inconclusive evidence to REVIEW. R2 and R3 require REVERIFY for a traced change or known interface/configuration mismatch. R4 and R5 send incomplete or out-of-window evidence to REVIEW. R7 requires REVERIFY when the evidence lacks a required subsystem. R6 returns a REUSE candidate only after those checks pass. [Source and rule table](../examples/change-impact-demo/README.md).
 
 **Implemented:** basic field comparison, provisional recommendation, synthetic-date window and recorded approval flag. **Not implemented:** actual test execution, anomaly lifecycle, human authorization workflow, verified evidence provenance or real certification decision. Thus Figure 1 is a **conceptual engineering workflow**, not a literal flowchart of all executed Python operations. Passing synthetic pytest tests is not a real verification campaign.

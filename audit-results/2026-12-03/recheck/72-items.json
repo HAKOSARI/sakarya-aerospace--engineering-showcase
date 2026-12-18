@@ -1,0 +1,795 @@
+{
+  "source_commit": "10fa4d114e086f1b804c288d6fdb6a7e90e5787b",
+  "observation_sha256": "f76c5ed135376b40e93394256ee6a11190cd80473a36ea0d5ea30abeb0d14954",
+  "selection_sha256": "67ed11cc6c322f60119ad70032837d3d99875633694f1d8f981acf9e0ab9f750",
+  "omitted_distinct_ids": [],
+  "total_omitted_occurrences": 0,
+  "failures_full": 74,
+  "failures_selected": 74,
+  "core_mutants": 11,
+  "missed_core_mutants": 0,
+  "canary_both_exact_marker": true,
+  "canary_in_denominator": false,
+  "mutations": [
+    {
+      "id": "R1_disable",
+      "rule": "R1",
+      "full_failures": 5,
+      "selected_failures": 5,
+      "missed_mutant": false,
+      "omitted_failures": 0,
+      "full_total_seconds": 0.23678959799872246,
+      "selected_total_seconds": 0.2379216900008032,
+      "full_failed_nodes": [
+        {
+          "position": 2,
+          "node": "tests/test_camera_evidence.py::test_all_scenarios_match_expected_outcomes_and_rule_ids"
+        },
+        {
+          "position": 4,
+          "node": "tests/test_camera_evidence.py::test_fail_and_inconclusive_never_reuse"
+        },
+        {
+          "position": 48,
+          "node": "tests/test_camera_evidence.py::test_missing_text_preserves_higher_priority_decisions[failed-first]"
+        },
+        {
+          "position": 49,
+          "node": "tests/test_camera_evidence.py::test_missing_text_preserves_higher_priority_decisions[inconclusive-first]"
+        },
+        {
+          "position": 64,
+          "node": "tests/test_scope_evidence.py::test_scenario_table[S06]"
+        }
+      ],
+      "selected_failed_nodes": [
+        {
+          "position": 2,
+          "node": "tests/test_camera_evidence.py::test_all_scenarios_match_expected_outcomes_and_rule_ids"
+        },
+        {
+          "position": 4,
+          "node": "tests/test_camera_evidence.py::test_fail_and_inconclusive_never_reuse"
+        },
+        {
+          "position": 48,
+          "node": "tests/test_camera_evidence.py::test_missing_text_preserves_higher_priority_decisions[failed-first]"
+        },
+        {
+          "position": 49,
+          "node": "tests/test_camera_evidence.py::test_missing_text_preserves_higher_priority_decisions[inconclusive-first]"
+        },
+        {
+          "position": 61,
+          "node": "tests/test_scope_evidence.py::test_scenario_table[S06]"
+        }
+      ]
+    },
+    {
+      "id": "R2_disable",
+      "rule": "R2",
+      "full_failures": 4,
+      "selected_failures": 4,
+      "missed_mutant": false,
+      "omitted_failures": 0,
+      "full_total_seconds": 0.21749501299927942,
+      "selected_total_seconds": 0.21522445200025686,
+      "full_failed_nodes": [
+        {
+          "position": 2,
+          "node": "tests/test_camera_evidence.py::test_all_scenarios_match_expected_outcomes_and_rule_ids"
+        },
+        {
+          "position": 9,
+          "node": "tests/test_camera_evidence.py::test_multiple_requirements_get_independent_distinct_dispositions"
+        },
+        {
+          "position": 50,
+          "node": "tests/test_camera_evidence.py::test_missing_text_preserves_higher_priority_decisions[changed-dependency-first]"
+        },
+        {
+          "position": 67,
+          "node": "tests/test_scope_evidence.py::test_scenario_table[S07b]"
+        }
+      ],
+      "selected_failed_nodes": [
+        {
+          "position": 2,
+          "node": "tests/test_camera_evidence.py::test_all_scenarios_match_expected_outcomes_and_rule_ids"
+        },
+        {
+          "position": 9,
+          "node": "tests/test_camera_evidence.py::test_multiple_requirements_get_independent_distinct_dispositions"
+        },
+        {
+          "position": 50,
+          "node": "tests/test_camera_evidence.py::test_missing_text_preserves_higher_priority_decisions[changed-dependency-first]"
+        },
+        {
+          "position": 64,
+          "node": "tests/test_scope_evidence.py::test_scenario_table[S07b]"
+        }
+      ]
+    },
+    {
+      "id": "R3_unsafe_reuse",
+      "rule": "R3",
+      "full_failures": 9,
+      "selected_failures": 9,
+      "missed_mutant": false,
+      "omitted_failures": 0,
+      "full_total_seconds": 0.24020667999866419,
+      "selected_total_seconds": 0.23224763799953507,
+      "full_failed_nodes": [
+        {
+          "position": 2,
+          "node": "tests/test_camera_evidence.py::test_all_scenarios_match_expected_outcomes_and_rule_ids"
+        },
+        {
+          "position": 8,
+          "node": "tests/test_camera_evidence.py::test_mismatched_interface_or_configuration_never_reuses_evidence"
+        },
+        {
+          "position": 44,
+          "node": "tests/test_camera_evidence.py::test_nonblank_mismatch_is_not_normalized_into_a_match[different-interface_version]"
+        },
+        {
+          "position": 45,
+          "node": "tests/test_camera_evidence.py::test_nonblank_mismatch_is_not_normalized_into_a_match[different-config_hash]"
+        },
+        {
+          "position": 46,
+          "node": "tests/test_camera_evidence.py::test_nonblank_mismatch_is_not_normalized_into_a_match[padded-interface_version]"
+        },
+        {
+          "position": 47,
+          "node": "tests/test_camera_evidence.py::test_nonblank_mismatch_is_not_normalized_into_a_match[padded-config_hash]"
+        },
+        {
+          "position": 51,
+          "node": "tests/test_camera_evidence.py::test_missing_text_preserves_higher_priority_decisions[known-config-mismatch]"
+        },
+        {
+          "position": 52,
+          "node": "tests/test_camera_evidence.py::test_missing_text_preserves_higher_priority_decisions[known-interface-mismatch]"
+        },
+        {
+          "position": 66,
+          "node": "tests/test_scope_evidence.py::test_scenario_table[S07]"
+        }
+      ],
+      "selected_failed_nodes": [
+        {
+          "position": 2,
+          "node": "tests/test_camera_evidence.py::test_all_scenarios_match_expected_outcomes_and_rule_ids"
+        },
+        {
+          "position": 8,
+          "node": "tests/test_camera_evidence.py::test_mismatched_interface_or_configuration_never_reuses_evidence"
+        },
+        {
+          "position": 44,
+          "node": "tests/test_camera_evidence.py::test_nonblank_mismatch_is_not_normalized_into_a_match[different-interface_version]"
+        },
+        {
+          "position": 45,
+          "node": "tests/test_camera_evidence.py::test_nonblank_mismatch_is_not_normalized_into_a_match[different-config_hash]"
+        },
+        {
+          "position": 46,
+          "node": "tests/test_camera_evidence.py::test_nonblank_mismatch_is_not_normalized_into_a_match[padded-interface_version]"
+        },
+        {
+          "position": 47,
+          "node": "tests/test_camera_evidence.py::test_nonblank_mismatch_is_not_normalized_into_a_match[padded-config_hash]"
+        },
+        {
+          "position": 51,
+          "node": "tests/test_camera_evidence.py::test_missing_text_preserves_higher_priority_decisions[known-config-mismatch]"
+        },
+        {
+          "position": 52,
+          "node": "tests/test_camera_evidence.py::test_missing_text_preserves_higher_priority_decisions[known-interface-mismatch]"
+        },
+        {
+          "position": 63,
+          "node": "tests/test_scope_evidence.py::test_scenario_table[S07]"
+        }
+      ]
+    },
+    {
+      "id": "R4_drop_config_hash",
+      "rule": "R4",
+      "full_failures": 6,
+      "selected_failures": 6,
+      "missed_mutant": false,
+      "omitted_failures": 0,
+      "full_total_seconds": 0.2308753319994139,
+      "selected_total_seconds": 0.22145179499966616,
+      "full_failed_nodes": [
+        {
+          "position": 11,
+          "node": "tests/test_camera_evidence.py::test_missing_config_hash_requires_review_even_with_other_evidence_valid"
+        },
+        {
+          "position": 15,
+          "node": "tests/test_camera_evidence.py::test_blank_provenance_requires_review[none-config_hash]"
+        },
+        {
+          "position": 19,
+          "node": "tests/test_camera_evidence.py::test_blank_provenance_requires_review[empty-config_hash]"
+        },
+        {
+          "position": 23,
+          "node": "tests/test_camera_evidence.py::test_blank_provenance_requires_review[spaces-config_hash]"
+        },
+        {
+          "position": 27,
+          "node": "tests/test_camera_evidence.py::test_blank_provenance_requires_review[tabs-newline-config_hash]"
+        },
+        {
+          "position": 31,
+          "node": "tests/test_camera_evidence.py::test_blank_provenance_requires_review[nonbreaking-space-config_hash]"
+        }
+      ],
+      "selected_failed_nodes": [
+        {
+          "position": 11,
+          "node": "tests/test_camera_evidence.py::test_missing_config_hash_requires_review_even_with_other_evidence_valid"
+        },
+        {
+          "position": 15,
+          "node": "tests/test_camera_evidence.py::test_blank_provenance_requires_review[none-config_hash]"
+        },
+        {
+          "position": 19,
+          "node": "tests/test_camera_evidence.py::test_blank_provenance_requires_review[empty-config_hash]"
+        },
+        {
+          "position": 23,
+          "node": "tests/test_camera_evidence.py::test_blank_provenance_requires_review[spaces-config_hash]"
+        },
+        {
+          "position": 27,
+          "node": "tests/test_camera_evidence.py::test_blank_provenance_requires_review[tabs-newline-config_hash]"
+        },
+        {
+          "position": 31,
+          "node": "tests/test_camera_evidence.py::test_blank_provenance_requires_review[nonbreaking-space-config_hash]"
+        }
+      ]
+    },
+    {
+      "id": "R5_disable",
+      "rule": "R5",
+      "full_failures": 4,
+      "selected_failures": 4,
+      "missed_mutant": false,
+      "omitted_failures": 0,
+      "full_total_seconds": 0.23784621999948286,
+      "selected_total_seconds": 0.21520723100002215,
+      "full_failed_nodes": [
+        {
+          "position": 2,
+          "node": "tests/test_camera_evidence.py::test_all_scenarios_match_expected_outcomes_and_rule_ids"
+        },
+        {
+          "position": 5,
+          "node": "tests/test_camera_evidence.py::test_missing_and_future_dates_route_to_review"
+        },
+        {
+          "position": 9,
+          "node": "tests/test_camera_evidence.py::test_multiple_requirements_get_independent_distinct_dispositions"
+        },
+        {
+          "position": 65,
+          "node": "tests/test_scope_evidence.py::test_scenario_table[S06b]"
+        }
+      ],
+      "selected_failed_nodes": [
+        {
+          "position": 2,
+          "node": "tests/test_camera_evidence.py::test_all_scenarios_match_expected_outcomes_and_rule_ids"
+        },
+        {
+          "position": 5,
+          "node": "tests/test_camera_evidence.py::test_missing_and_future_dates_route_to_review"
+        },
+        {
+          "position": 9,
+          "node": "tests/test_camera_evidence.py::test_multiple_requirements_get_independent_distinct_dispositions"
+        },
+        {
+          "position": 62,
+          "node": "tests/test_scope_evidence.py::test_scenario_table[S06b]"
+        }
+      ]
+    },
+    {
+      "id": "R6_wrong_label",
+      "rule": "R6",
+      "full_failures": 10,
+      "selected_failures": 10,
+      "missed_mutant": false,
+      "omitted_failures": 0,
+      "full_total_seconds": 0.23377852299927326,
+      "selected_total_seconds": 0.22199422600169783,
+      "full_failed_nodes": [
+        {
+          "position": 2,
+          "node": "tests/test_camera_evidence.py::test_all_scenarios_match_expected_outcomes_and_rule_ids"
+        },
+        {
+          "position": 9,
+          "node": "tests/test_camera_evidence.py::test_multiple_requirements_get_independent_distinct_dispositions"
+        },
+        {
+          "position": 56,
+          "node": "tests/test_scope_evidence.py::test_scenario_table[S01]"
+        },
+        {
+          "position": 58,
+          "node": "tests/test_scope_evidence.py::test_scenario_table[S03]"
+        },
+        {
+          "position": 68,
+          "node": "tests/test_scope_evidence.py::test_s08_independent"
+        },
+        {
+          "position": 69,
+          "node": "tests/test_scope_evidence.py::test_s08_order_independent"
+        },
+        {
+          "position": 70,
+          "node": "tests/test_scope_evidence.py::test_s08_removal_independent"
+        },
+        {
+          "position": 71,
+          "node": "tests/test_scope_evidence.py::test_s09_no_union_across_records"
+        },
+        {
+          "position": 72,
+          "node": "tests/test_scope_evidence.py::test_all_961_nonempty_scope_pairs"
+        },
+        {
+          "position": 73,
+          "node": "tests/test_scope_evidence.py::test_template_is_reuse_candidate"
+        }
+      ],
+      "selected_failed_nodes": [
+        {
+          "position": 2,
+          "node": "tests/test_camera_evidence.py::test_all_scenarios_match_expected_outcomes_and_rule_ids"
+        },
+        {
+          "position": 9,
+          "node": "tests/test_camera_evidence.py::test_multiple_requirements_get_independent_distinct_dispositions"
+        },
+        {
+          "position": 53,
+          "node": "tests/test_scope_evidence.py::test_scenario_table[S01]"
+        },
+        {
+          "position": 55,
+          "node": "tests/test_scope_evidence.py::test_scenario_table[S03]"
+        },
+        {
+          "position": 65,
+          "node": "tests/test_scope_evidence.py::test_s08_independent"
+        },
+        {
+          "position": 66,
+          "node": "tests/test_scope_evidence.py::test_s08_order_independent"
+        },
+        {
+          "position": 67,
+          "node": "tests/test_scope_evidence.py::test_s08_removal_independent"
+        },
+        {
+          "position": 68,
+          "node": "tests/test_scope_evidence.py::test_s09_no_union_across_records"
+        },
+        {
+          "position": 69,
+          "node": "tests/test_scope_evidence.py::test_all_961_nonempty_scope_pairs"
+        },
+        {
+          "position": 70,
+          "node": "tests/test_scope_evidence.py::test_template_is_reuse_candidate"
+        }
+      ]
+    },
+    {
+      "id": "R7_disable",
+      "rule": "R7",
+      "full_failures": 8,
+      "selected_failures": 8,
+      "missed_mutant": false,
+      "omitted_failures": 0,
+      "full_total_seconds": 0.23463873400032753,
+      "selected_total_seconds": 0.21452125200084993,
+      "full_failed_nodes": [
+        {
+          "position": 57,
+          "node": "tests/test_scope_evidence.py::test_scenario_table[S02]"
+        },
+        {
+          "position": 59,
+          "node": "tests/test_scope_evidence.py::test_scenario_table[S04]"
+        },
+        {
+          "position": 68,
+          "node": "tests/test_scope_evidence.py::test_s08_independent"
+        },
+        {
+          "position": 69,
+          "node": "tests/test_scope_evidence.py::test_s08_order_independent"
+        },
+        {
+          "position": 70,
+          "node": "tests/test_scope_evidence.py::test_s08_removal_independent"
+        },
+        {
+          "position": 71,
+          "node": "tests/test_scope_evidence.py::test_s09_no_union_across_records"
+        },
+        {
+          "position": 72,
+          "node": "tests/test_scope_evidence.py::test_all_961_nonempty_scope_pairs"
+        },
+        {
+          "position": 75,
+          "node": "tests/test_scope_evidence.py::test_scope_gap_never_auto_accepted_with_human_approval_recorded"
+        }
+      ],
+      "selected_failed_nodes": [
+        {
+          "position": 54,
+          "node": "tests/test_scope_evidence.py::test_scenario_table[S02]"
+        },
+        {
+          "position": 56,
+          "node": "tests/test_scope_evidence.py::test_scenario_table[S04]"
+        },
+        {
+          "position": 65,
+          "node": "tests/test_scope_evidence.py::test_s08_independent"
+        },
+        {
+          "position": 66,
+          "node": "tests/test_scope_evidence.py::test_s08_order_independent"
+        },
+        {
+          "position": 67,
+          "node": "tests/test_scope_evidence.py::test_s08_removal_independent"
+        },
+        {
+          "position": 68,
+          "node": "tests/test_scope_evidence.py::test_s09_no_union_across_records"
+        },
+        {
+          "position": 69,
+          "node": "tests/test_scope_evidence.py::test_all_961_nonempty_scope_pairs"
+        },
+        {
+          "position": 72,
+          "node": "tests/test_scope_evidence.py::test_scope_gap_never_auto_accepted_with_human_approval_recorded"
+        }
+      ]
+    },
+    {
+      "id": "R7_nonempty_intersection",
+      "rule": "R7",
+      "full_failures": 10,
+      "selected_failures": 10,
+      "missed_mutant": false,
+      "omitted_failures": 0,
+      "full_total_seconds": 0.2532739880007284,
+      "selected_total_seconds": 0.2406734759988467,
+      "full_failed_nodes": [
+        {
+          "position": 2,
+          "node": "tests/test_camera_evidence.py::test_all_scenarios_match_expected_outcomes_and_rule_ids"
+        },
+        {
+          "position": 9,
+          "node": "tests/test_camera_evidence.py::test_multiple_requirements_get_independent_distinct_dispositions"
+        },
+        {
+          "position": 56,
+          "node": "tests/test_scope_evidence.py::test_scenario_table[S01]"
+        },
+        {
+          "position": 58,
+          "node": "tests/test_scope_evidence.py::test_scenario_table[S03]"
+        },
+        {
+          "position": 68,
+          "node": "tests/test_scope_evidence.py::test_s08_independent"
+        },
+        {
+          "position": 69,
+          "node": "tests/test_scope_evidence.py::test_s08_order_independent"
+        },
+        {
+          "position": 70,
+          "node": "tests/test_scope_evidence.py::test_s08_removal_independent"
+        },
+        {
+          "position": 71,
+          "node": "tests/test_scope_evidence.py::test_s09_no_union_across_records"
+        },
+        {
+          "position": 72,
+          "node": "tests/test_scope_evidence.py::test_all_961_nonempty_scope_pairs"
+        },
+        {
+          "position": 73,
+          "node": "tests/test_scope_evidence.py::test_template_is_reuse_candidate"
+        }
+      ],
+      "selected_failed_nodes": [
+        {
+          "position": 2,
+          "node": "tests/test_camera_evidence.py::test_all_scenarios_match_expected_outcomes_and_rule_ids"
+        },
+        {
+          "position": 9,
+          "node": "tests/test_camera_evidence.py::test_multiple_requirements_get_independent_distinct_dispositions"
+        },
+        {
+          "position": 53,
+          "node": "tests/test_scope_evidence.py::test_scenario_table[S01]"
+        },
+        {
+          "position": 55,
+          "node": "tests/test_scope_evidence.py::test_scenario_table[S03]"
+        },
+        {
+          "position": 65,
+          "node": "tests/test_scope_evidence.py::test_s08_independent"
+        },
+        {
+          "position": 66,
+          "node": "tests/test_scope_evidence.py::test_s08_order_independent"
+        },
+        {
+          "position": 67,
+          "node": "tests/test_scope_evidence.py::test_s08_removal_independent"
+        },
+        {
+          "position": 68,
+          "node": "tests/test_scope_evidence.py::test_s09_no_union_across_records"
+        },
+        {
+          "position": 69,
+          "node": "tests/test_scope_evidence.py::test_all_961_nonempty_scope_pairs"
+        },
+        {
+          "position": 70,
+          "node": "tests/test_scope_evidence.py::test_template_is_reuse_candidate"
+        }
+      ]
+    },
+    {
+      "id": "R7_subset_direction_swapped",
+      "rule": "R7",
+      "full_failures": 8,
+      "selected_failures": 8,
+      "missed_mutant": false,
+      "omitted_failures": 0,
+      "full_total_seconds": 0.21622190599919122,
+      "selected_total_seconds": 0.21350742899994657,
+      "full_failed_nodes": [
+        {
+          "position": 57,
+          "node": "tests/test_scope_evidence.py::test_scenario_table[S02]"
+        },
+        {
+          "position": 58,
+          "node": "tests/test_scope_evidence.py::test_scenario_table[S03]"
+        },
+        {
+          "position": 68,
+          "node": "tests/test_scope_evidence.py::test_s08_independent"
+        },
+        {
+          "position": 69,
+          "node": "tests/test_scope_evidence.py::test_s08_order_independent"
+        },
+        {
+          "position": 70,
+          "node": "tests/test_scope_evidence.py::test_s08_removal_independent"
+        },
+        {
+          "position": 71,
+          "node": "tests/test_scope_evidence.py::test_s09_no_union_across_records"
+        },
+        {
+          "position": 72,
+          "node": "tests/test_scope_evidence.py::test_all_961_nonempty_scope_pairs"
+        },
+        {
+          "position": 75,
+          "node": "tests/test_scope_evidence.py::test_scope_gap_never_auto_accepted_with_human_approval_recorded"
+        }
+      ],
+      "selected_failed_nodes": [
+        {
+          "position": 54,
+          "node": "tests/test_scope_evidence.py::test_scenario_table[S02]"
+        },
+        {
+          "position": 55,
+          "node": "tests/test_scope_evidence.py::test_scenario_table[S03]"
+        },
+        {
+          "position": 65,
+          "node": "tests/test_scope_evidence.py::test_s08_independent"
+        },
+        {
+          "position": 66,
+          "node": "tests/test_scope_evidence.py::test_s08_order_independent"
+        },
+        {
+          "position": 67,
+          "node": "tests/test_scope_evidence.py::test_s08_removal_independent"
+        },
+        {
+          "position": 68,
+          "node": "tests/test_scope_evidence.py::test_s09_no_union_across_records"
+        },
+        {
+          "position": 69,
+          "node": "tests/test_scope_evidence.py::test_all_961_nonempty_scope_pairs"
+        },
+        {
+          "position": 72,
+          "node": "tests/test_scope_evidence.py::test_scope_gap_never_auto_accepted_with_human_approval_recorded"
+        }
+      ]
+    },
+    {
+      "id": "R7_subset_to_equality",
+      "rule": "R7",
+      "full_failures": 2,
+      "selected_failures": 2,
+      "missed_mutant": false,
+      "omitted_failures": 0,
+      "full_total_seconds": 0.3132033299989416,
+      "selected_total_seconds": 0.22808255800009647,
+      "full_failed_nodes": [
+        {
+          "position": 58,
+          "node": "tests/test_scope_evidence.py::test_scenario_table[S03]"
+        },
+        {
+          "position": 72,
+          "node": "tests/test_scope_evidence.py::test_all_961_nonempty_scope_pairs"
+        }
+      ],
+      "selected_failed_nodes": [
+        {
+          "position": 55,
+          "node": "tests/test_scope_evidence.py::test_scenario_table[S03]"
+        },
+        {
+          "position": 69,
+          "node": "tests/test_scope_evidence.py::test_all_961_nonempty_scope_pairs"
+        }
+      ]
+    },
+    {
+      "id": "R7_wrong_label",
+      "rule": "R7",
+      "full_failures": 8,
+      "selected_failures": 8,
+      "missed_mutant": false,
+      "omitted_failures": 0,
+      "full_total_seconds": 0.2779182940012106,
+      "selected_total_seconds": 0.22160487700057274,
+      "full_failed_nodes": [
+        {
+          "position": 57,
+          "node": "tests/test_scope_evidence.py::test_scenario_table[S02]"
+        },
+        {
+          "position": 59,
+          "node": "tests/test_scope_evidence.py::test_scenario_table[S04]"
+        },
+        {
+          "position": 68,
+          "node": "tests/test_scope_evidence.py::test_s08_independent"
+        },
+        {
+          "position": 69,
+          "node": "tests/test_scope_evidence.py::test_s08_order_independent"
+        },
+        {
+          "position": 70,
+          "node": "tests/test_scope_evidence.py::test_s08_removal_independent"
+        },
+        {
+          "position": 71,
+          "node": "tests/test_scope_evidence.py::test_s09_no_union_across_records"
+        },
+        {
+          "position": 72,
+          "node": "tests/test_scope_evidence.py::test_all_961_nonempty_scope_pairs"
+        },
+        {
+          "position": 75,
+          "node": "tests/test_scope_evidence.py::test_scope_gap_never_auto_accepted_with_human_approval_recorded"
+        }
+      ],
+      "selected_failed_nodes": [
+        {
+          "position": 54,
+          "node": "tests/test_scope_evidence.py::test_scenario_table[S02]"
+        },
+        {
+          "position": 56,
+          "node": "tests/test_scope_evidence.py::test_scenario_table[S04]"
+        },
+        {
+          "position": 65,
+          "node": "tests/test_scope_evidence.py::test_s08_independent"
+        },
+        {
+          "position": 66,
+          "node": "tests/test_scope_evidence.py::test_s08_order_independent"
+        },
+        {
+          "position": 67,
+          "node": "tests/test_scope_evidence.py::test_s08_removal_independent"
+        },
+        {
+          "position": 68,
+          "node": "tests/test_scope_evidence.py::test_s09_no_union_across_records"
+        },
+        {
+          "position": 69,
+          "node": "tests/test_scope_evidence.py::test_all_961_nonempty_scope_pairs"
+        },
+        {
+          "position": 72,
+          "node": "tests/test_scope_evidence.py::test_scope_gap_never_auto_accepted_with_human_approval_recorded"
+        }
+      ]
+    }
+  ],
+  "full": {
+    "mutated_run_wall_total_seconds": 2.6922476179952355,
+    "mutated_run_wall_median_seconds": 0.23678959799872246,
+    "mutated_selection_cost_total_seconds": 0.0,
+    "tests": 75,
+    "baseline_median_wall_seconds": 0.20993419399928825,
+    "selection_median_seconds": 0.0,
+    "apfd": 0.7012121212121213,
+    "illustrative_weighted_apfd": 0.6627586206896553,
+    "clean_wall_seconds": [
+      0.2628800830007094,
+      0.1985275150000234,
+      0.21284122399993066,
+      0.2081454990002385,
+      0.20993419399928825
+    ]
+  },
+  "selected": {
+    "mutated_run_wall_total_seconds": 2.4624366240022937,
+    "mutated_run_wall_median_seconds": 0.22160487700057274,
+    "mutated_selection_cost_total_seconds": 0.0013776539999525994,
+    "tests": 72,
+    "baseline_median_wall_seconds": 0.25892285000190896,
+    "selection_median_seconds": 3.2410000130767e-05,
+    "apfd": 0.7039141414141414,
+    "illustrative_weighted_apfd": 0.665948275862069,
+    "clean_wall_seconds": [
+      0.25892285000190896,
+      0.2673197620006249,
+      0.26285495799857017,
+      0.2103924269995332,
+      0.20733940600075584
+    ]
+  }
+}
